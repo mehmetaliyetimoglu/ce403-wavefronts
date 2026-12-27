@@ -1,0 +1,4 @@
+*.exe
+__pycache__/
+logs/_*.txt
+scripts/_*.py
