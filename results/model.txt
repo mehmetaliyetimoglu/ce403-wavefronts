@@ -1,36 +1,36 @@
-OpenMP diag: 1thr=5.45x, 2thr=2.50x, 4thr=1.23x, 6thr=0.60x, 8thr=0.42x, 12thr=0.28x, 14thr=0.26x, 20thr=0.18x
-OpenMP tile: 1thr=0.90x, 2thr=1.85x, 4thr=2.92x, 6thr=4.61x, 8thr=4.59x, 12thr=6.01x, 14thr=6.04x, 20thr=6.77x
+OpenMP diag: 1thr=5.29x, 2thr=3.82x, 4thr=2.48x, 6thr=1.78x, 8thr=1.34x, 12thr=0.89x, 14thr=0.74x, 20thr=0.56x
+OpenMP tile: 1thr=0.90x, 2thr=1.56x, 4thr=3.33x, 6thr=4.90x, 8thr=5.65x, 12thr=6.68x, 14thr=7.23x, 20thr=7.20x
 ping-pong fit, all n:     alpha=0.328 us  beta=0.0940 ns/B  (bandwidth 10.64 GB/s)
 ping-pong fit, n<=256KB:  alpha=0.321 us  beta=0.1287 ns/B  (bandwidth 7.77 GB/s)
-t_c (sequential, N=M=40000) = 1.124 ns/cell, GCUPS_seq = 0.889
-P=4: B*(model)=19.5;  measured best B=256 (T=0.434s); model at measured best B: 0.461s
-   B: 16: meas 0.438/model 0.451, 32: meas 0.436/model 0.451, 64: meas 0.434/model 0.452, 128: meas 0.436/model 0.455, 256: meas 0.434/model 0.461, 512: meas 0.449/model 0.472, 1024: meas 0.495/model 0.495, 2048: meas 0.486/model 0.530, 4096: meas 0.541/model 0.599
-P=6: B*(model)=18.5;  measured best B=64 (T=0.300s); model at measured best B: 0.302s
-   B: 16: meas 0.308/model 0.301, 32: meas 0.306/model 0.301, 64: meas 0.300/model 0.302, 128: meas 0.304/model 0.305, 256: meas 0.304/model 0.311, 512: meas 0.314/model 0.322, 1024: meas 0.335/model 0.345, 2048: meas 0.367/model 0.384, 4096: meas 0.420/model 0.461
-strong P=1: T=1.744s speedup(vs P=1)=1.00 eff=1.00 speedup(vs seq)=1.03
-strong P=2: T=0.888s speedup(vs P=1)=1.96 eff=0.98 speedup(vs seq)=2.03
-strong P=4: T=0.440s speedup(vs P=1)=3.96 eff=0.99 speedup(vs seq)=4.09
-strong P=6: T=0.311s speedup(vs P=1)=5.60 eff=0.93 speedup(vs seq)=5.78
-strong P=8: T=0.311s speedup(vs P=1)=5.61 eff=0.70 speedup(vs seq)=5.79
-strong P=12: T=0.273s speedup(vs P=1)=6.40 eff=0.53 speedup(vs seq)=6.60
-strong P=14: T=0.266s speedup(vs P=1)=6.55 eff=0.47 speedup(vs seq)=6.76
-strong P=20: T=0.250s speedup(vs P=1)=6.96 eff=0.35 speedup(vs seq)=7.18
-weak P=1: T=0.439s eff=1.00
-weak P=2: T=0.442s eff=0.99
-weak P=4: T=0.476s eff=0.92
-weak P=6: T=0.512s eff=0.86
-weak P=8: T=0.649s eff=0.68
-weak P=14: T=0.845s eff=0.52
+t_c (sequential, N=M=100000) = 1.013 ns/cell, GCUPS_seq = 0.987
+P=4: B*(model)=20.6;  measured best B=64 (T=2.525s); model at measured best B: 2.539s
+   B: 16: meas 2.565/model 2.536, 32: meas 2.563/model 2.536, 64: meas 2.525/model 2.539, 128: meas 2.557/model 2.545, 256: meas 2.625/model 2.555, 512: meas 2.571/model 2.580, 1024: meas 2.703/model 2.619, 2048: meas 2.773/model 2.697, 4096: meas 2.895/model 2.905
+P=6: B*(model)=19.5;  measured best B=256 (T=1.766s); model at measured best B: 1.712s
+   B: 16: meas 1.822/model 1.692, 32: meas 1.779/model 1.692, 64: meas 1.777/model 1.695, 128: meas 1.777/model 1.701, 256: meas 1.766/model 1.712, 512: meas 1.785/model 1.738, 1024: meas 1.859/model 1.781, 2048: meas 1.983/model 1.867, 4096: meas 2.056/model 2.075
+strong P=1: T=9.785s speedup(vs P=1)=1.00 eff=1.00 speedup(vs seq)=1.04
+strong P=2: T=4.903s speedup(vs P=1)=2.00 eff=1.00 speedup(vs seq)=2.07
+strong P=4: T=2.572s speedup(vs P=1)=3.80 eff=0.95 speedup(vs seq)=3.94
+strong P=6: T=1.757s speedup(vs P=1)=5.57 eff=0.93 speedup(vs seq)=5.77
+strong P=8: T=1.668s speedup(vs P=1)=5.87 eff=0.73 speedup(vs seq)=6.07
+strong P=12: T=1.418s speedup(vs P=1)=6.90 eff=0.57 speedup(vs seq)=7.14
+strong P=14: T=1.346s speedup(vs P=1)=7.27 eff=0.52 speedup(vs seq)=7.52
+strong P=20: T=1.349s speedup(vs P=1)=7.25 eff=0.36 speedup(vs seq)=7.51
+weak P=1: T=0.418s eff=1.00
+weak P=2: T=0.412s eff=1.01
+weak P=4: T=0.415s eff=1.01
+weak P=6: T=0.432s eff=0.97
+weak P=8: T=0.597s eff=0.70
+weak P=14: T=0.798s eff=0.52
 CUDA N=M=100000: naive 3.56 GCUPS; best tiled K=1: tiled K=1 T=128 TW=256 98.24; best K>1: tiled K=4 T=128 TW=256 111.85
 | Version | time [s] | GCUPS | speedup vs seq | peak RSS [MB] |
 |---|---|---|---|---|
-| sequential | 2.614 | 0.96 | 1.0x | 13.2 |
-| OpenMP anti-diagonal (6 thr, P-cores) | 2.779 | 0.90 | 0.94x | 13.8 |
-| OpenMP anti-diagonal (1 thr, SIMD) | 0.492 | 5.08 | 5.31x | 13.3 |
-| OpenMP tiled (20 thr) | 0.398 | 6.28 | 6.57x | 13.8 |
-| MPI pipeline P=6 | 0.467 | 5.35 | 5.6x | 114.7 |
-| MPI pipeline P=14 | 0.372 | 6.72 | 7.02x | 238.0 |
-| CUDA naive | 1.421 | 1.76 | 1.84x | 133.8 |
-| CUDA tiled (K=1, best tile) | 0.043 | 58.34 | 61.0x | 134.1 |
-| CUDA optimized (T=128,K=4,TW=256) | 0.042 | 59.92 | 62.66x | 133.5 |
+| sequential | 10.180 | 0.98 | 1.0x | 13.7 |
+| OpenMP anti-diagonal (6 thr, P-cores) | 5.320 | 1.88 | 1.91x | 14.7 |
+| OpenMP anti-diagonal (1 thr, SIMD) | 1.894 | 5.28 | 5.37x | 14.2 |
+| OpenMP tiled (20 thr) | 1.395 | 7.17 | 7.3x | 14.4 |
+| MPI pipeline P=6 | 1.766 | 5.66 | 5.76x | 117.9 |
+| MPI pipeline P=14 | 1.381 | 7.24 | 7.37x | 246.1 |
+| CUDA naive | 2.797 | 3.57 | 3.64x | 133.9 |
+| CUDA tiled (K=1, best tile) | 0.102 | 98.46 | 100.23x | 133.6 |
+| CUDA optimized (T=128,K=4,TW=256) | 0.089 | 111.94 | 113.95x | 132.1 |
 

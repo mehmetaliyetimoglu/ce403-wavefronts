@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 if command -v make >/dev/null; then make; else mingw32-make; fi
 python scripts/fuzz.py 60 1
 python scripts/bench.py check omp pingpong mpi hybrid cuda
-python scripts/plots.py                      # picks best MPI block height / CUDA config for the summary
+python scripts/plots.py                      # picks the best CUDA configs for the summary
 export K1_BEST="$(grep K1_BEST results/cuda_best.txt | cut -d= -f2)"
 export CUDA_BEST="$(grep CUDA_BEST results/cuda_best.txt | cut -d= -f2)"
 python scripts/bench.py cudaan summary skew

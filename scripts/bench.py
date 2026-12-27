@@ -99,7 +99,7 @@ def sec_check():
     print("check:", sum(r["match_seq"] == "PASS" for r in rows), "/", len(rows), "PASS")
 
 def sec_omp():
-    log = Log("omp"); N = int(os.environ.get("OMP_N", "30000")); rows = []
+    log = Log("omp"); N = int(os.environ.get("OMP_N", "100000")); rows = []
     seq = bench(log, "seq", [EXE("seq"), N, N, ID]); rows.append(dict(version="seq", threads=1, S="", **{k: seq[k] for k in ("time",)}))
     tc = seq["time"] / (N * N)
     # tile size study
@@ -125,7 +125,7 @@ def sec_pingpong():
     write_csv("pingpong", rows)
 
 def sec_mpi():
-    log = Log("mpi"); N = int(os.environ.get("MPI_N", "40000")); rows = []
+    log = Log("mpi"); N = int(os.environ.get("MPI_N", "100000")); rows = []
     seq = bench(log, "seq", [EXE("seq"), N, N, ID]); tc = seq["time"] / (N * N)
     open("results/mpi_meta.txt", "w").write(f"N={N}\nseq_time={seq['time']}\nt_c={tc}\n")
     ref = (seq["best"], seq["i"], seq["j"], seq["cs"])
@@ -137,7 +137,7 @@ def sec_mpi():
             rows.append(dict(kind="Bsweep", P=P, B=B, N=N, M=N, time=r["time"]))
     best = {P: min((r for r in rows if r["kind"] == "Bsweep" and r["P"] == P), key=lambda r: r["time"])["B"] for P in (4, 6)}
     log.w(f"best measured B: {best}")
-    Bs = int(os.environ.get("MPI_B", best[6]))
+    Bs = int(os.environ.get("MPI_B", "64"))
     for P in (1, 2, 4, 6, 8, 12, 14, 20):
         r = bench(log, f"strong P={P}", mpi(P, "mpi_wave", N, N, ID, Bs), cpus=P); chk(r)
         rows.append(dict(kind="strong", P=P, B=Bs, N=N, M=N, time=r["time"]))
@@ -168,8 +168,8 @@ def sec_cuda():
     write_csv("cuda", rows)
 
 def sec_hybrid():
-    """D2: MPI+OpenMP hybrid vs pure MPI with the same number of cores (N=M=40000, B=64)."""
-    log = Log("hybrid"); N = int(os.environ.get("MPI_N", "40000")); rows = []
+    """D2: MPI+OpenMP hybrid vs pure MPI with the same number of cores (N=M=100000, B=64)."""
+    log = Log("hybrid"); N = int(os.environ.get("MPI_N", "100000")); rows = []
     seq = bench(log, "seq", [EXE("seq"), N, N, ID]); ref = (seq["best"], seq["i"], seq["j"], seq["cs"])
     B = int(os.environ.get("MPI_B", "64"))
     for W, cfgs in ((6, [(6, 1), (3, 2), (2, 3), (1, 6)]), (12, [(12, 1), (6, 2), (4, 3), (2, 6), (1, 12)]), (20, [(20, 1), (10, 2), (5, 4), (4, 5), (2, 10), (1, 20)])):
@@ -198,7 +198,7 @@ def sec_cudaan():
     write_csv("cuda_size", rows)
 
 def sec_summary():
-    log = Log("summary"); N = int(os.environ.get("SUM_N", "50000")); rows = []
+    log = Log("summary"); N = int(os.environ.get("SUM_N", "100000")); rows = []
     def add(v, cmd, env=None, cpus=1):
         r = bench(log, v, [str(c) for c in cmd], env=env, track_mem=True, cpus=cpus)
         rows.append(dict(version=v, N=N, time=r["time"], gcups=N * N / r["time"] / 1e9, peak_mem_mb=round(r["peak_mb"], 1), best=r["best"], i=r["i"], j=r["j"], cs=r["cs"]))
@@ -211,7 +211,7 @@ def sec_summary():
     for P in (6, 14):
         add(f"MPI pipeline P={P}", mpi(P, "mpi_wave", N, N, ID, os.environ.get("MPI_B", 64)), None, P)
     add("CUDA naive", [EXE("cuda_sw"), N, N, ID, "naive"])
-    add("CUDA tiled (K=1, best tile)", [EXE("cuda_sw"), N, N, ID, "tiled"] + os.environ.get("K1_BEST", "64 1 128").split())
+    add("CUDA tiled (K=1, best tile)", [EXE("cuda_sw"), N, N, ID, "tiled"] + os.environ.get("K1_BEST", "128 1 256").split())
     cfg = os.environ.get("CUDA_BEST", "128 4 256").split()
     add(f"CUDA optimized (T={cfg[0]},K={cfg[1]},TW={cfg[2]})", [EXE("cuda_sw"), N, N, ID, "tiled"] + cfg)
     ref = rows[0]

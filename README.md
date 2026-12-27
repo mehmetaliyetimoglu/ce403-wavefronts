@@ -16,7 +16,7 @@ test ID: seed 17, match 2, mismatch -3, gap -4). **Set `PROJECT_ID=<your k>` bef
 | `scripts/fuzz.py` | random tests of all programs against a full-table Python reference (`logs/fuzz.log`) |
 | `scripts/plots.py` | fits α/β, model, B*, all plots (`plots/`), summary table, `results/model.txt` |
 | `scripts/make_report.py` | fills `scripts/report_template.html` with the result tables and writes `report.html` |
-| `scripts/profile_cuda.py` | Nsight Compute runs (needs GPU-counter permission, see report §4; run with `PROFILE=1` as administrator) |
+| `scripts/profile_cuda.py` | Nsight Compute runs (needs GPU-counter permission, see report §5.3; run with `PROFILE=1` as administrator) |
 | `run_all.sh` | rebuild + rerun everything |
 
 Usage of every program: `prog N M [k]` (+ extra args above) – prints

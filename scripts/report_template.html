@@ -12,8 +12,8 @@ table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeri
 <p>This project computes the same Smith-Waterman table with sequential, OpenMP, MPI and CUDA programs. It covers Parts A, B and C and two extensions: D3 (skewed dependency) and D2 (MPI + OpenMP).</p>
 <p><b>Personal ID.</b> All results use k = 0, the public test ID (seed 17, match 2, mismatch −3, gap −4), because I had not received a personal ID when this report was written. Every program takes k as an argument, and <code>PROJECT_ID=&lt;k&gt; ./run_all.sh</code> repeats all experiments for another ID.</p>
 {{sum}}
-<ul><li>The fastest version is the optimized CUDA kernel. At N = M = 100 000 it reaches 111.8 GCUPS.</li>
-<li>On the CPU, the MPI pipeline and tiled OpenMP are the fastest, at 6.7 and 6.3 GCUPS.</li>
+<ul><li>The fastest version is the optimized CUDA kernel. At N = M = 100 000 it reaches 111.9 GCUPS, 114 times the sequential speed.</li>
+<li>On the CPU, the MPI pipeline and tiled OpenMP are the fastest, both at 7.2 GCUPS.</li>
 <li>The OpenMP anti-diagonal version does not scale on this machine. Section 3 explains why.</li></ul>
 
 <h2>2. Setup and correctness</h2>
@@ -33,7 +33,7 @@ table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeri
 <p class="eq">key = score · 2<sup>40</sup> + (2<sup>40</sup> − 1 − pos),&nbsp;&nbsp; pos = (i − 1) · M + (j − 1)</p>
 <p>A higher score gives a larger key. For equal scores, the cell that comes first in row-major order gives the larger key. The global result is therefore a plain maximum: <code>MPI_MAX</code> in MPI, <code>atomicMax</code> in CUDA and a merge at the end in OpenMP. <code>MPI_MAXLOC</code> on (score, rank) would choose the lowest rank instead of the smallest (i, j), which is wrong. The checksum is a <code>uint32_t</code> sum, which wraps modulo 2<sup>32</sup> as required.</p>
 <h3>2.5 Memory</h3>
-<p>No version stores the table; all use O(N + M) memory. The full table would need 10 GB at N = M = 50 000. The peak values in Table 1 were sampled with psutil, because <code>/usr/bin/time -v</code> is not available on Windows. The higher MPI and CUDA values are mostly runtime overhead, not table data.</p>
+<p>No version stores the table; all use O(N + M) memory. The full table would need 40 GB at N = M = 100 000. The peak values in Table 1 were sampled with psutil, because <code>/usr/bin/time -v</code> is not available on Windows. The higher MPI and CUDA values are mostly runtime overhead, not table data.</p>
 
 <h2>3. Part A: sequential and OpenMP</h2>
 <h3>3.1 Design</h3>
@@ -44,10 +44,10 @@ table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeri
 <h3>3.2 Results</h3>
 {{omps}}{{omp}}{{f1}}
 <h3>3.3 Why the tiled version is faster</h3>
-<ul><li><b>Synchronization.</b> The anti-diagonal version needs 59 999 barriers; the tiled version needs 235. One thread computes an average diagonal in about 3 µs (0.185 s / 59 999). With 6 threads each diagonal takes about 28 µs, so nearly all the time is synchronization, and more threads make it slower.</li>
-<li><b>Cache.</b> A tile works on one row of 256 integers and its borders, which fit in the L1 cache. The diagonal version passes over arrays of up to N integers on every diagonal.</li>
-<li><b>Load balance.</b> There are 118 × 118 tiles. The first and last 19 tile-diagonals have fewer than 20 tiles, so some of 20 threads must wait there.</li></ul>
-<p>With one thread, the anti-diagonal version is 5.5 times faster than the baseline because its cells are independent and can use SIMD. The row-by-row loop cannot, since each cell needs its left neighbour. The tiled speedup grows slowly beyond 6 threads, where the slower E-cores and shared P-cores are added.</p>
+<ul><li><b>Synchronization.</b> The anti-diagonal version needs 199 999 barriers; the tiled version needs 391. One thread computes an average diagonal in about 10 µs (1.926 s / 199 999), so 6 threads would ideally need less than 2 µs. They take about 29 µs, so most of the time is parallel overhead such as synchronization, and more threads make it slower.</li>
+<li><b>Cache.</b> A tile works on one row of 512 integers and its borders, which fit in the L1 cache. The diagonal version passes over arrays of up to N integers on every diagonal.</li>
+<li><b>Load balance.</b> There are 196 × 196 tiles. The first and last 19 tile-diagonals have fewer than 20 tiles, so some of 20 threads must wait there.</li></ul>
+<p>With one thread, the anti-diagonal version is 5.3 times faster than the baseline because its cells are independent and can use SIMD. The row-by-row loop cannot, since each cell needs its left neighbour. The tiled speedup grows more slowly beyond 6 threads, where the slower E-cores are added, and stops growing after 14, where threads start to share P-cores. Tile sizes from 256 to 2048 differ by less than 3 %, so the exact choice of S matters little.</p>
 
 <h2>4. Part B: MPI</h2>
 <h3>4.1 Ping-pong</h3>
@@ -64,14 +64,14 @@ table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeri
 <p class="eq">T(B) = (N/B + P − 1) · (B · (M/P) · t<sub>c</sub> + α + 4βB)</p>
 <p>Only two parts depend on B: the latency Nα/B, which falls with B, and the pipeline start-up (P − 1) · B · (M t<sub>c</sub>/P + 4β), which grows with B. Setting the derivative to zero gives:</p>
 <p class="eq">B* = √( N α / ((P − 1) · (M t<sub>c</sub>/P + 4β)) )</p>
-<p>With t<sub>c</sub> = 1.124 ns from the sequential run, the prediction is <b>B* = {{b4}} for P = 4 and {{b6}} for P = 6</b>.</p>
+<p>With t<sub>c</sub> = 1.013 ns from the sequential run, the prediction is <b>B* = {{b4}} for P = 4 and {{b6}} for P = 6</b>.</p>
 {{bsweep}}{{f3}}
-<ul><li><b>Small B.</b> From B = 16 to 256 the measured time is almost constant, because α is very small. The fastest values are B = 256 (P = 4) and B = 64 (P = 6), but the differences are too small to confirm the exact position of B*.</li>
+<ul><li><b>Small B.</b> From B = 16 to 512 the measured time changes by at most 4 %, because α is very small. The fastest values are B = 64 (P = 4) and B = 256 (P = 6), but the differences are too small to confirm the exact position of B*.</li>
 <li><b>Large B.</b> The time rises as predicted, because the last ranks wait longer for the pipeline to fill.</li>
-<li><b>Error.</b> The model is between 2 % too low and 11 % too high. A likely reason is that t<sub>c</sub> was measured with full rows of 160 KB, while each rank works on shorter rows that fit the cache better.</li></ul>
+<li><b>Error.</b> The model is between 7 % too low and 1 % too high. It is mostly too low, and more so for P = 6. A possible reason, which I did not test, is that t<sub>c</sub> was measured with one busy core, while several busy cores share power and cache.</li></ul>
 <h3>4.4 Scaling</h3>
 {{scal}}{{f4}}
-<p>Strong scaling is close to ideal up to 6 ranks, which all run on P-cores. From 8 ranks on, some ranks run on E-cores but still get the same number of columns, so the fast ranks wait for the slow ones. Giving the E-cores fewer columns should help; this was not implemented. Weak scaling shows the same effect.</p>
+<p>Strong scaling is close to ideal up to 6 ranks, which all run on P-cores. From 8 ranks on, some ranks run on E-cores but still get the same number of columns, so the fast ranks wait for the slow ones. Going from 14 to 20 ranks gives no further gain. Giving the E-cores fewer columns should help; this was not implemented. Weak scaling shows the same effect.</p>
 
 <h2>5. Part C: CUDA</h2>
 <h3>5.1 Design</h3>
@@ -104,12 +104,12 @@ table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeri
 <p>Pure MPI was faster for every core count. Both versions have the same number of pipeline stages, so threads do not shorten the pipeline. Messages inside one machine are already cheap, which leaves little to gain. A hybrid version may do better between machines, but I could not test this.</p>
 
 <h2>7. Limitations</h2>
-<ul><li>The results use the public ID, not a personal ID, and the hidden test sizes were not available.</li><li>Only one machine with one GPU was used. There are no measurements between nodes, and D1 was not possible.</li><li>CPU scaling was measured at N = M = 30 000 and 40 000, and the common comparison at 50 000. Only CUDA was measured at 100 000 and above.</li><li>Beyond 6 workers, CPU scaling mixes fast and slow cores.</li><li>The Nsight Compute values describe one launch, not the whole run.</li></ul>
+<ul><li>The results use the public ID, not a personal ID, and the hidden test sizes were not available.</li><li>Only one machine with one GPU was used. There are no measurements between nodes, and D1 was not possible.</li><li>The main comparison, OpenMP, MPI strong scaling, D2 and the CUDA tile study use N = M = 100 000. D3 was measured only at 30 000, and weak scaling uses N = 20 000.</li><li>Beyond 6 workers, CPU scaling mixes fast and slow cores.</li><li>The Nsight Compute values describe one launch, not the whole run.</li></ul>
 
 <h2>8. How to reproduce</h2>
 <p>The README describes how to build and run each program. <code>./run_all.sh</code> builds everything, runs all experiments and creates the logs, result files and figures. <code>python scripts/make_report.py</code> then fills the tables of this report from the result files.</p>
 
-<h2 class="pb">Appendix: AI-usage statement</h2>
+<h2>Appendix: AI-usage statement</h2>
 <h3>Tools</h3><p>Claude Code (Anthropic) in VS Code, with the models Claude Sonnet 5.5 and, for the final revisions of the report and scripts, Claude Opus 5.6. No other AI tool was used.</p>
 <h3>What the tool did</h3><ul><li>It wrote essentially all of the code for Parts A to D, the scripts, the README and this report.</li><li>It compiled, tested and debugged the programs and ran the measurements on my computer.</li></ul>
 <h3>What I did</h3><ul><li>I gave the tool the assignment and decided which ID to use.</li><li>I asked for the additional extension work and for the revisions of this report.</li><li>I approved the Nsight Compute run and provided the hardware for all measurements.</li><li>I did not write the source code by hand.</li></ul>

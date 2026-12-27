@@ -1,151 +1,151 @@
-[seq] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 30000 30000 0 env={} -> best=33 i=28392 j=17546 checksum=924691327 time=0.994000
-[seq] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 30000 30000 0 env={} -> best=33 i=28392 j=17546 checksum=924691327 time=1.001000
-[seq] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 30000 30000 0 env={} -> best=33 i=28392 j=17546 checksum=924691327 time=1.009000
-[seq] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 30000 30000 0 env={} -> best=33 i=28392 j=17546 checksum=924691327 time=1.025000
-[seq] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 30000 30000 0 env={} -> best=33 i=28392 j=17546 checksum=924691327 time=1.044000
-[seq] MEDIAN time=1.009000 min=0.994000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=16 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.773000
-[tile S=16 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.827000
-[tile S=16 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.795000
-[tile S=16 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.780000
-[tile S=16 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.818000
-[tile S=16 thr=6] MEDIAN time=0.795000 min=0.773000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=32 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.336000
-[tile S=32 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.355000
-[tile S=32 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.331000
-[tile S=32 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.389000
-[tile S=32 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.420000
-[tile S=32 thr=6] MEDIAN time=0.355000 min=0.331000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=64 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.413000
-[tile S=64 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.247000
-[tile S=64 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.296000
-[tile S=64 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.406000
-[tile S=64 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.252000
-[tile S=64 thr=6] MEDIAN time=0.296000 min=0.247000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=128 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.216000
-[tile S=128 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.220000
-[tile S=128 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.251000
-[tile S=128 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.286000
-[tile S=128 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.239000
-[tile S=128 thr=6] MEDIAN time=0.239000 min=0.216000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=256 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.202000
-[tile S=256 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.232000
-[tile S=256 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.203000
-[tile S=256 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.206000
-[tile S=256 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.202000
-[tile S=256 thr=6] MEDIAN time=0.203000 min=0.202000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=512 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.210000
-[tile S=512 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.224000
-[tile S=512 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.218000
-[tile S=512 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.208000
-[tile S=512 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.200000
-[tile S=512 thr=6] MEDIAN time=0.210000 min=0.200000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=1024 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.228000
-[tile S=1024 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.213000
-[tile S=1024 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.224000
-[tile S=1024 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.221000
-[tile S=1024 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.230000
-[tile S=1024 thr=6] MEDIAN time=0.224000 min=0.213000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile S=2048 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.267000
-[tile S=2048 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.251000
-[tile S=2048 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.235000
-[tile S=2048 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.263000
-[tile S=2048 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.249000
-[tile S=2048 thr=6] MEDIAN time=0.251000 min=0.235000 result=('33', '28392', '17546', '924691327') consistent=True
-chosen tile size S=256
-[diag thr=1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.187000
-[diag thr=1] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.170000
-[diag thr=1] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.186000
-[diag thr=1] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.172000
-[diag thr=1] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.185000
-[diag thr=1] MEDIAN time=0.185000 min=0.170000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.122000
-[tile thr=1] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.116000
-[tile thr=1] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.141000
-[tile thr=1] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.153000
-[tile thr=1] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '1'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.112000
-[tile thr=1] MEDIAN time=1.122000 min=1.112000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=2] run0: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.418000
-[diag thr=2] run1: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.404000
-[diag thr=2] run2: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.399000
-[diag thr=2] run3: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.398000
-[diag thr=2] run4: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.429000
-[diag thr=2] MEDIAN time=0.404000 min=0.398000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=2] run0: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.723000
-[tile thr=2] run1: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.544000
-[tile thr=2] run2: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.742000
-[tile thr=2] run3: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.537000
-[tile thr=2] run4: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '2'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.538000
-[tile thr=2] MEDIAN time=0.544000 min=0.537000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=4] run0: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.042000
-[diag thr=4] run1: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.806000
-[diag thr=4] run2: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.823000
-[diag thr=4] run3: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.848000
-[diag thr=4] run4: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.801000
-[diag thr=4] MEDIAN time=0.823000 min=0.801000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=4] run0: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.358000
-[tile thr=4] run1: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.346000
-[tile thr=4] run2: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.374000
-[tile thr=4] run3: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.311000
-[tile thr=4] run4: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '4'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.329000
-[tile thr=4] MEDIAN time=0.346000 min=0.311000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.716000
-[diag thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.686000
-[diag thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.722000
-[diag thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.630000
-[diag thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=1.616000
-[diag thr=6] MEDIAN time=1.686000 min=1.616000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.266000
-[tile thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.219000
-[tile thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.217000
-[tile thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.211000
-[tile thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.228000
-[tile thr=6] MEDIAN time=0.219000 min=0.211000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=8] run0: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=2.401000
-[diag thr=8] run1: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=2.384000
-[diag thr=8] run2: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=2.404000
-[diag thr=8] run3: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=2.400000
-[diag thr=8] run4: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=2.471000
-[diag thr=8] MEDIAN time=2.401000 min=2.384000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=8] run0: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.228000
-[tile thr=8] run1: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.220000
-[tile thr=8] run2: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.239000
-[tile thr=8] run3: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.202000
-[tile thr=8] run4: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '8'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.194000
-[tile thr=8] MEDIAN time=0.220000 min=0.194000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=12] run0: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.627000
-[diag thr=12] run1: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.621000
-[diag thr=12] run2: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.606000
-[diag thr=12] run3: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.642000
-[diag thr=12] run4: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.513000
-[diag thr=12] MEDIAN time=3.621000 min=3.513000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=12] run0: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.176000
-[tile thr=12] run1: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.178000
-[tile thr=12] run2: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.167000
-[tile thr=12] run3: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.164000
-[tile thr=12] run4: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '12'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.168000
-[tile thr=12] MEDIAN time=0.168000 min=0.164000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=14] run0: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.893000
-[diag thr=14] run1: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.996000
-[diag thr=14] run2: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.579000
-[diag thr=14] run3: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.741000
-[diag thr=14] run4: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=3.872000
-[diag thr=14] MEDIAN time=3.872000 min=3.579000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=14] run0: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.182000
-[tile thr=14] run1: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.178000
-[tile thr=14] run2: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.167000
-[tile thr=14] run3: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.154000
-[tile thr=14] run4: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '14'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.151000
-[tile thr=14] MEDIAN time=0.167000 min=0.151000 result=('33', '28392', '17546', '924691327') consistent=True
-[diag thr=20] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=5.515000
-[diag thr=20] run1: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=5.626000
-[diag thr=20] run2: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=5.502000
-[diag thr=20] run3: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=5.509000
-[diag thr=20] run4: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=5.506000
-[diag thr=20] MEDIAN time=5.509000 min=5.502000 result=('33', '28392', '17546', '924691327') consistent=True
-[tile thr=20] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.153000
-[tile thr=20] run1: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.149000
-[tile thr=20] run2: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.159000
-[tile thr=20] run3: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.148000
-[tile thr=20] run4: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 30000 30000 0 256 env={'OMP_NUM_THREADS': '20'} -> best=33 i=28392 j=17546 checksum=924691327 time=0.149000
-[tile thr=20] MEDIAN time=0.149000 min=0.148000 result=('33', '28392', '17546', '924691327') consistent=True
+[seq] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 100000 100000 0 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.186000
+[seq] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 100000 100000 0 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.096000
+[seq] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 100000 100000 0 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.225000
+[seq] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 100000 100000 0 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.152000
+[seq] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 100000 100000 0 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.322000
+[seq] MEDIAN time=10.186000 min=10.096000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=16 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.589000
+[tile S=16 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.282000
+[tile S=16 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.210000
+[tile S=16 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.242000
+[tile S=16 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 16 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.376000
+[tile S=16 thr=6] MEDIAN time=7.282000 min=7.210000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=32 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=4.264000
+[tile S=32 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=5.521000
+[tile S=32 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.783000
+[tile S=32 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=4.141000
+[tile S=32 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 32 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.787000
+[tile S=32 thr=6] MEDIAN time=4.141000 min=3.783000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=64 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.292000
+[tile S=64 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.172000
+[tile S=64 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.539000
+[tile S=64 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.842000
+[tile S=64 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 64 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.302000
+[tile S=64 thr=6] MEDIAN time=2.302000 min=2.172000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=128 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.313000
+[tile S=128 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.805000
+[tile S=128 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.725000
+[tile S=128 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.704000
+[tile S=128 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 128 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.753000
+[tile S=128 thr=6] MEDIAN time=2.725000 min=2.313000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=256 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.125000
+[tile S=256 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.163000
+[tile S=256 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.075000
+[tile S=256 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.144000
+[tile S=256 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 256 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.085000
+[tile S=256 thr=6] MEDIAN time=2.125000 min=2.075000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=512 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.059000
+[tile S=512 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.088000
+[tile S=512 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.094000
+[tile S=512 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.078000
+[tile S=512 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.148000
+[tile S=512 thr=6] MEDIAN time=2.088000 min=2.059000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=1024 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.085000
+[tile S=1024 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.118000
+[tile S=1024 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.060000
+[tile S=1024 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.150000
+[tile S=1024 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 1024 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.114000
+[tile S=1024 thr=6] MEDIAN time=2.114000 min=2.060000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile S=2048 thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.137000
+[tile S=2048 thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.171000
+[tile S=2048 thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.175000
+[tile S=2048 thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.141000
+[tile S=2048 thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 2048 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.137000
+[tile S=2048 thr=6] MEDIAN time=2.141000 min=2.137000 result=('39', '29392', '96805', '1690289137') consistent=True
+chosen tile size S=512
+[diag thr=1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.927000
+[diag thr=1] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.926000
+[diag thr=1] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.869000
+[diag thr=1] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.033000
+[diag thr=1] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.829000
+[diag thr=1] MEDIAN time=1.926000 min=1.829000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.449000
+[tile thr=1] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.352000
+[tile thr=1] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.351000
+[tile thr=1] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.336000
+[tile thr=1] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.328000
+[tile thr=1] MEDIAN time=11.351000 min=11.328000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=2] run0: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.663000
+[diag thr=2] run1: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.669000
+[diag thr=2] run2: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.656000
+[diag thr=2] run3: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.788000
+[diag thr=2] run4: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.909000
+[diag thr=2] MEDIAN time=2.669000 min=2.656000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=2] run0: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.295000
+[tile thr=2] run1: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.534000
+[tile thr=2] run2: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.655000
+[tile thr=2] run3: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.516000
+[tile thr=2] run4: cpus=2(mask 5) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '2'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.512000
+[tile thr=2] MEDIAN time=6.516000 min=6.295000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=4] run0: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.878000
+[diag thr=4] run1: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.906000
+[diag thr=4] run2: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=4.100000
+[diag thr=4] run3: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=4.150000
+[diag thr=4] run4: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=4.160000
+[diag thr=4] MEDIAN time=4.100000 min=3.878000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=4] run0: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.052000
+[tile thr=4] run1: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.063000
+[tile thr=4] run2: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.988000
+[tile thr=4] run3: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.196000
+[tile thr=4] run4: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '4'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.113000
+[tile thr=4] MEDIAN time=3.063000 min=2.988000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=5.713000
+[diag thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=5.540000
+[diag thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=5.707000
+[diag thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=5.714000
+[diag thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=5.582000
+[diag thr=6] MEDIAN time=5.707000 min=5.540000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.166000
+[tile thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.052000
+[tile thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.080000
+[tile thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.202000
+[tile thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.071000
+[tile thr=6] MEDIAN time=2.080000 min=2.052000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=8] run0: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.624000
+[diag thr=8] run1: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.645000
+[diag thr=8] run2: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=7.708000
+[diag thr=8] run3: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.938000
+[diag thr=8] run4: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.868000
+[diag thr=8] MEDIAN time=7.624000 min=6.868000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=8] run0: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.897000
+[tile thr=8] run1: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.803000
+[tile thr=8] run2: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.911000
+[tile thr=8] run3: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.769000
+[tile thr=8] run4: cpus=8(mask 3555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '8'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.780000
+[tile thr=8] MEDIAN time=1.803000 min=1.769000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=12] run0: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.515000
+[diag thr=12] run1: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.556000
+[diag thr=12] run2: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.377000
+[diag thr=12] run3: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.451000
+[diag thr=12] run4: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=11.658000
+[diag thr=12] MEDIAN time=11.451000 min=10.515000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=12] run0: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.496000
+[tile thr=12] run1: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.473000
+[tile thr=12] run2: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.524000
+[tile thr=12] run3: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.588000
+[tile thr=12] run4: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '12'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.530000
+[tile thr=12] MEDIAN time=1.524000 min=1.473000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=14] run0: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=12.861000
+[diag thr=14] run1: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=13.957000
+[diag thr=14] run2: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=13.680000
+[diag thr=14] run3: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=14.592000
+[diag thr=14] run4: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=13.841000
+[diag thr=14] MEDIAN time=13.841000 min=12.861000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=14] run0: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.394000
+[tile thr=14] run1: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.404000
+[tile thr=14] run2: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.442000
+[tile thr=14] run3: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.408000
+[tile thr=14] run4: cpus=14(mask FF555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '14'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.476000
+[tile thr=14] MEDIAN time=1.408000 min=1.394000 result=('39', '29392', '96805', '1690289137') consistent=True
+[diag thr=20] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=17.465000
+[diag thr=20] run1: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=18.259000
+[diag thr=20] run2: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=18.036000
+[diag thr=20] run3: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=17.460000
+[diag thr=20] run4: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=18.136000
+[diag thr=20] MEDIAN time=18.036000 min=17.460000 result=('39', '29392', '96805', '1690289137') consistent=True
+[tile thr=20] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.477000
+[tile thr=20] run1: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.415000
+[tile thr=20] run2: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.364000
+[tile thr=20] run3: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.348000
+[tile thr=20] run4: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=1.424000
+[tile thr=20] MEDIAN time=1.415000 min=1.348000 result=('39', '29392', '96805', '1690289137') consistent=True
