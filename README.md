@@ -12,7 +12,7 @@ test ID: seed 17, match 2, mismatch -3, gap -4). **Set `PROJECT_ID=<your k>` bef
 | `src/mpi_hybrid.c` | D2: MPI + OpenMP hybrid (`OMP_NUM_THREADS=nt mpiexec -n P mpi_hybrid N M k B`) |
 | `src/pingpong.c`, `src/mpi_wave.c` | MPI ping-pong; pipelined column-decomposed wavefront `mpi_wave N M k B` |
 | `src/cuda_sw.cu` | CUDA: `naive` (1 launch / anti-diagonal) and `tiled T K TW` (T threads, K rows per thread, TW columns); `info`/`launch` = static occupancy report / launch-only overhead; `-DSKEW` = D3 naive |
-| `scripts/bench.py` | benchmark driver, median of 5, pins CPU affinity, writes `logs/*.log` and `results/*.csv` |
+| `scripts/bench.py` | benchmark driver, median of 5, pins CPU affinity, writes `logs/*.log` and `results/*.csv` (`mem` = single runs for peak memory only, their times are not used) |
 | `scripts/fuzz.py` | random tests of all programs against a full-table Python reference (`logs/fuzz.log`) |
 | `scripts/plots.py` | fits α/β, model, B*, all plots (`plots/`), summary table, `results/model.txt` |
 | `scripts/make_report.py` | fills `scripts/report_template.html` with the result tables and writes `report.html` |

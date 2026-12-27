@@ -33,7 +33,7 @@ table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeri
 <p class="eq">key = score · 2<sup>40</sup> + (2<sup>40</sup> − 1 − pos),&nbsp;&nbsp; pos = (i − 1) · M + (j − 1)</p>
 <p>A higher score gives a larger key. For equal scores, the cell that comes first in row-major order gives the larger key. The global result is therefore a plain maximum: <code>MPI_MAX</code> in MPI, <code>atomicMax</code> in CUDA and a merge at the end in OpenMP. <code>MPI_MAXLOC</code> on (score, rank) would choose the lowest rank instead of the smallest (i, j), which is wrong. The checksum is a <code>uint32_t</code> sum, which wraps modulo 2<sup>32</sup> as required.</p>
 <h3>2.5 Memory</h3>
-<p>No version stores the table; all use O(N + M) memory. The full table would need 40 GB at N = M = 100 000. The peak values in Table 1 were sampled with psutil, because <code>/usr/bin/time -v</code> is not available on Windows. The higher MPI and CUDA values are mostly runtime overhead, not table data.</p>
+<p>No version stores the table; all use O(N + M) memory. The full table would need 40 GB at N = M = 100 000. The peak values in Table 1 were sampled with psutil (<code>logs/mem.log</code>), because <code>/usr/bin/time -v</code> is not available on Windows. The higher MPI and CUDA values are mostly runtime overhead, not table data.</p>
 
 <h2>3. Part A: sequential and OpenMP</h2>
 <h3>3.1 Design</h3>

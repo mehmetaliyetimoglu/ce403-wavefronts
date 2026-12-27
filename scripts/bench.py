@@ -57,7 +57,7 @@ def bench(log, label, cmd, env=None, reps=None, track_mem=False, cpus=1):
     med = statistics.median(times)
     ok = len(res) == 1
     b = list(res)[0]
-    log.w(f"[{label}] MEDIAN time={med:.6f} min={min(times):.6f} result={b} consistent={ok}")
+    log.w(f"[{label}] MEDIAN time={med:.6f} min={min(times):.6f} result={b} consistent={ok}" + (f" peak_mem_mb={peak / 2**20:.1f}" if track_mem else ""))
     return dict(time=med, tmin=min(times), best=b[0], i=b[1], j=b[2], cs=b[3], ok=ok, peak_mb=peak / 2**20)
 
 def write_csv(name, rows):
@@ -197,10 +197,14 @@ def sec_cudaan():
         rows.append(dict(version="naive", N=n, time=r["time"], gcups=n * n / r["time"] / 1e9))
     write_csv("cuda_size", rows)
 
-def sec_summary():
-    log = Log("summary"); N = int(os.environ.get("SUM_N", "100000")); rows = []
+def sec_mem():
+    """Peak memory of every version (one run each); logs/mem.log, results/mem.csv."""
+    sec_summary("mem", 1)
+
+def sec_summary(name="summary", reps=None):
+    log = Log(name); N = int(os.environ.get("SUM_N", "100000")); rows = []
     def add(v, cmd, env=None, cpus=1):
-        r = bench(log, v, [str(c) for c in cmd], env=env, track_mem=True, cpus=cpus)
+        r = bench(log, v, [str(c) for c in cmd], env=env, reps=reps, track_mem=True, cpus=cpus)
         rows.append(dict(version=v, N=N, time=r["time"], gcups=N * N / r["time"] / 1e9, peak_mem_mb=round(r["peak_mb"], 1), best=r["best"], i=r["i"], j=r["j"], cs=r["cs"]))
     om = dict(l.strip().split("=") for l in open("results/omp_meta.txt")) if os.path.exists("results/omp_meta.txt") else {"best_S": "256"}
     S = om["best_S"]
@@ -218,7 +222,8 @@ def sec_summary():
     for r in rows:
         r["speedup"] = round(ref["time"] / r["time"], 2)
         assert (r["best"], r["i"], r["j"], r["cs"]) == (ref["best"], ref["i"], ref["j"], ref["cs"]), "summary mismatch " + r["version"]
-    write_csv("summary", rows)
+    if name == "mem": rows = [{k: r[k] for k in ("version", "N", "peak_mem_mb")} for r in rows]   # single runs: times are not used
+    write_csv(name, rows)
 
 def sec_skew():
     log = Log("skew"); rows = []
@@ -236,6 +241,6 @@ def sec_skew():
 
 if __name__ == "__main__":
     secs = sys.argv[1:] or ["all"]
-    if "all" in secs: secs = ["check", "omp", "pingpong", "mpi", "cuda", "cudaan", "summary", "skew"]
+    if "all" in secs: secs = ["check", "omp", "pingpong", "mpi", "cuda", "cudaan", "summary", "mem", "skew"]
     for s in secs:
         print("== section", s, flush=True); t = time.time(); globals()["sec_" + s](); print(f"   done in {time.time()-t:.0f}s", flush=True)

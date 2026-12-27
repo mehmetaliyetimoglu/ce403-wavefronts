@@ -33,9 +33,9 @@ V["b4"], V["b6"] = f"{bs(4):.1f}", f"{bs(6):.1f}"
 V["bsweep"] = table(["B", "P=4 measured [s]", "P=4 model [s]", "Error", "P=6 measured [s]", "P=6 model [s]", "Error"],
     [[B] + sum([[f"{sw[P,B]:.3f}", f"{mod(B,P):.3f}", pct(100*(mod(B,P)/sw[P,B]-1))] for P in (4, 6)], []) for B in sorted({b for _, b in sw})], "Table 5. Measured and predicted T(B), N = M = 100 000.")
 st = [x for x in m if x["kind"] == "strong"]; wk = {x["P"]: float(x["time"]) for x in m if x["kind"] == "weak"}; s1 = float(st[0]["time"])
-V["scal"] = table(["Ranks P", "Strong: time [s]", "Speedup", "Efficiency", "Weak: time [s]", "Efficiency"],
-    [[x["P"], f"{float(x['time']):.3f}", f"{s1/float(x['time']):.2f}", f"{100*s1/float(x['time'])/int(x['P']):.0f} %"] + ([f"{wk[x['P']]:.3f}", f"{100*wk['1']/wk[x['P']]:.0f} %"] if x["P"] in wk else ["–", "–"]) for x in st],
-    "Table 6. Scaling with B = 64. Strong: N = M = 100 000. Weak: N = 20 000, M = 20 000·P. Relative to P = 1.")
+V["scal"] = table(["Ranks P", "Strong: time [s]", "Speedup vs sequential", "Speedup vs P = 1", "Efficiency", "Weak: time [s]", "Efficiency"],
+    [[x["P"], f"{float(x['time']):.3f}", f"{float(mm['seq_time'])/float(x['time']):.2f}", f"{s1/float(x['time']):.2f}", f"{100*s1/float(x['time'])/int(x['P']):.0f} %"] + ([f"{wk[x['P']]:.3f}", f"{100*wk['1']/wk[x['P']]:.0f} %"] if x["P"] in wk else ["–", "–"]) for x in st],
+    "Table 6. Scaling with B = 64. Strong: N = M = 100 000. Weak: N = 20 000, M = 20 000·P. Efficiency is relative to P = 1.")
 # --- CUDA
 c = rd("cuda"); G = lambda x: f"{float(x['gcups']):.1f}"
 k1 = [x for x in c if x["kind"] == "tiled_K1"]
@@ -49,8 +49,8 @@ k = [x for x in rd("skew") if x["time"]]; V["skew"] = table(["Version", "Time [s
 h = rd("hybrid"); pure = {x["cores"]: float(x["time"]) for x in h if x["threads"] == "1"}
 V["hyb"] = table(["Cores", "Ranks × threads", "Time [s]", "Compared with pure MPI"], [[x["cores"], f"{x['ranks']} × {x['threads']}" + (" (pure MPI)" if x["threads"] == "1" else ""), f"{float(x['time']):.3f}", "–" if x["threads"] == "1" else f"{100*(float(x['time'])/pure[x['cores']]-1):+.0f} %"] for x in h], "Table 11. D2, N = M = 100 000, B = 64.")
 nm = ["Sequential, 1 P-core", "OpenMP anti-diagonal, 6 threads", "OpenMP anti-diagonal, 1 thread (SIMD)", "OpenMP tiled, 20 threads", "MPI pipeline, 6 ranks", "MPI pipeline, 14 ranks", "CUDA naive", "CUDA tiled, K = 1", "CUDA optimized, K = 4"]
-q = rd("summary"); assert len(q) == len(nm)
-V["sum"] = table(["Version", "Time [s]", "GCUPS", "Speedup", "Peak memory [MB]"], [[a, f"{float(x['time']):.3f}", f"{float(x['gcups']):.2f}", f"{float(x['speedup']):.1f}×", x["peak_mem_mb"]] for a, x in zip(nm, q)], "Table 1. All versions at N = M = 100 000 (10<sup>10</sup> cells), k = 0. Memory is host memory, summed over all processes.")
+q = rd("summary"); mem = {x["version"]: x["peak_mem_mb"] for x in rd("mem")}; assert len(q) == len(nm) == len(mem)
+V["sum"] = table(["Version", "Time [s]", "GCUPS", "Speedup", "Peak memory [MB]"], [[a, f"{float(x['time']):.3f}", f"{float(x['gcups']):.2f}", f"{float(x['speedup']):.1f}×", mem[x["version"]]] for a, x in zip(nm, q)], "Table 1. All versions at N = M = 100 000 (10<sup>10</sup> cells), k = 0. Memory is host memory, summed over all processes.")
 V["f1"] = fig("1_openmp_speedup.png", "Figure 1. OpenMP speedup.", 58)
 V["f2"] = fig("2_pingpong.png", "Figure 2. Ping-pong time with the fitted lines.", 58)
 V["f3"] = fig("3_mpi_model.png", "Figure 3. Predicted and measured T(B).", 88)

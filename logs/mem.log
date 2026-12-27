@@ -1,0 +1,18 @@
+[sequential] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 100000 100000 0 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=10.766000
+[sequential] MEDIAN time=10.766000 min=10.766000 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=13.5
+[OpenMP anti-diagonal (6 thr, P-cores)] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '6'} -> best=39 i=29392 j=96805 checksum=1690289137 time=6.907000
+[OpenMP anti-diagonal (6 thr, P-cores)] MEDIAN time=6.907000 min=6.907000 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=14.2
+[OpenMP anti-diagonal (1 thr, SIMD)] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 100000 100000 0 env={'OMP_NUM_THREADS': '1'} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.070000
+[OpenMP anti-diagonal (1 thr, SIMD)] MEDIAN time=2.070000 min=2.070000 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=14.1
+[OpenMP tiled (20 thr)] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 100000 100000 0 512 env={'OMP_NUM_THREADS': '20'} -> best=39 i=29392 j=96805 checksum=1690289137 time=3.598000
+[OpenMP tiled (20 thr)] MEDIAN time=3.598000 min=3.598000 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=14.1
+[MPI pipeline P=6] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 100000 100000 0 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.282770
+[MPI pipeline P=6] MEDIAN time=2.282770 min=2.282770 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=118.1
+[MPI pipeline P=14] run0: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 100000 100000 0 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.693988
+[MPI pipeline P=14] MEDIAN time=2.693988 min=2.693988 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=244.7
+[CUDA naive] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 naive env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.137399
+[CUDA naive] MEDIAN time=2.137399 min=2.137399 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=133.5
+[CUDA tiled (K=1, best tile)] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.106871
+[CUDA tiled (K=1, best tile)] MEDIAN time=0.106871 min=0.106871 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=133.8
+[CUDA optimized (T=128,K=4,TW=256)] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.094733
+[CUDA optimized (T=128,K=4,TW=256)] MEDIAN time=0.094733 min=0.094733 result=('39', '29392', '96805', '1690289137') consistent=True peak_mem_mb=130.9

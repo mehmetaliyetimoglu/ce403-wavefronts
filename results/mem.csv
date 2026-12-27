@@ -1,0 +1,10 @@
+version,N,peak_mem_mb
+sequential,100000,13.5
+"OpenMP anti-diagonal (6 thr, P-cores)",100000,14.2
+"OpenMP anti-diagonal (1 thr, SIMD)",100000,14.1
+OpenMP tiled (20 thr),100000,14.1
+MPI pipeline P=6,100000,118.1
+MPI pipeline P=14,100000,244.7
+CUDA naive,100000,133.5
+"CUDA tiled (K=1, best tile)",100000,133.8
+"CUDA optimized (T=128,K=4,TW=256)",100000,130.9
