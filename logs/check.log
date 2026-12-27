@@ -1,0 +1,338 @@
+[seq 10x10] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 10 10 0 env={} -> best=4 i=3 j=5 checksum=53 time=0.000000
+[seq 10x10] MEDIAN time=0.000000 min=0.000000 result=('4', '3', '5', '53') consistent=True
+[omp_diag 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 10 10 0 env={} -> best=4 i=3 j=5 checksum=53 time=0.003000
+[omp_diag 10x10] MEDIAN time=0.003000 min=0.003000 result=('4', '3', '5', '53') consistent=True
+[omp_tile64 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 10 10 0 64 env={} -> best=4 i=3 j=5 checksum=53 time=0.001000
+[omp_tile64 10x10] MEDIAN time=0.001000 min=0.001000 result=('4', '3', '5', '53') consistent=True
+[omp_tile7 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 10 10 0 7 env={} -> best=4 i=3 j=5 checksum=53 time=0.002000
+[omp_tile7 10x10] MEDIAN time=0.002000 min=0.002000 result=('4', '3', '5', '53') consistent=True
+[mpi_P1 10x10] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 10 10 0 16 env={} -> best=4 i=3 j=5 checksum=53 time=0.000001
+[mpi_P1 10x10] MEDIAN time=0.000001 min=0.000001 result=('4', '3', '5', '53') consistent=True
+[mpi_P3 10x10] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 10 10 0 16 env={} -> best=4 i=3 j=5 checksum=53 time=0.000228
+[mpi_P3 10x10] MEDIAN time=0.000228 min=0.000228 result=('4', '3', '5', '53') consistent=True
+[mpi_P8 10x10] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 10 10 0 100 env={} -> best=4 i=3 j=5 checksum=53 time=0.000224
+[mpi_P8 10x10] MEDIAN time=0.000224 min=0.000224 result=('4', '3', '5', '53') consistent=True
+[hybrid_2x3 10x10] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 10 10 0 16 env={} -> best=4 i=3 j=5 checksum=53 time=0.038793
+[hybrid_2x3 10x10] MEDIAN time=0.038793 min=0.038793 result=('4', '3', '5', '53') consistent=True
+[hybrid_1x4 10x10] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 10 10 0 16 env={} -> best=4 i=3 j=5 checksum=53 time=0.003829
+[hybrid_1x4 10x10] MEDIAN time=0.003829 min=0.003829 result=('4', '3', '5', '53') consistent=True
+[cuda_naive 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 10 10 0 naive env={} -> best=4 i=3 j=5 checksum=53 time=0.000217
+[cuda_naive 10x10] MEDIAN time=0.000217 min=0.000217 result=('4', '3', '5', '53') consistent=True
+[cuda_tiled_32x1x32 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 10 10 0 tiled 32 1 32 env={} -> best=4 i=3 j=5 checksum=53 time=0.000039
+[cuda_tiled_32x1x32 10x10] MEDIAN time=0.000039 min=0.000039 result=('4', '3', '5', '53') consistent=True
+[cuda_tiled_64x4x128 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 10 10 0 tiled 64 4 128 env={} -> best=4 i=3 j=5 checksum=53 time=0.000044
+[cuda_tiled_64x4x128 10x10] MEDIAN time=0.000044 min=0.000044 result=('4', '3', '5', '53') consistent=True
+[cuda_tiled_32x16x64 10x10] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 10 10 0 tiled 32 16 64 env={} -> best=4 i=3 j=5 checksum=53 time=0.000052
+[cuda_tiled_32x16x64 10x10] MEDIAN time=0.000052 min=0.000052 result=('4', '3', '5', '53') consistent=True
+[seq 1000x1000] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 1000 1000 0 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.001000
+[seq 1000x1000] MEDIAN time=0.001000 min=0.001000 result=('22', '356', '813', '1026557') consistent=True
+[omp_diag 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 1000 1000 0 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.182000
+[omp_diag 1000x1000] MEDIAN time=0.182000 min=0.182000 result=('22', '356', '813', '1026557') consistent=True
+[omp_tile64 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1000 1000 0 64 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.004000
+[omp_tile64 1000x1000] MEDIAN time=0.004000 min=0.004000 result=('22', '356', '813', '1026557') consistent=True
+[omp_tile7 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1000 1000 0 7 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.030000
+[omp_tile7 1000x1000] MEDIAN time=0.030000 min=0.030000 result=('22', '356', '813', '1026557') consistent=True
+[mpi_P1 1000x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1000 1000 0 16 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.000911
+[mpi_P1 1000x1000] MEDIAN time=0.000911 min=0.000911 result=('22', '356', '813', '1026557') consistent=True
+[mpi_P3 1000x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1000 1000 0 16 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.000409
+[mpi_P3 1000x1000] MEDIAN time=0.000409 min=0.000409 result=('22', '356', '813', '1026557') consistent=True
+[mpi_P8 1000x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1000 1000 0 100 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.000354
+[mpi_P8 1000x1000] MEDIAN time=0.000354 min=0.000354 result=('22', '356', '813', '1026557') consistent=True
+[hybrid_2x3 1000x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1000 1000 0 16 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.007323
+[hybrid_2x3 1000x1000] MEDIAN time=0.007323 min=0.007323 result=('22', '356', '813', '1026557') consistent=True
+[hybrid_1x4 1000x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1000 1000 0 16 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.002425
+[hybrid_1x4 1000x1000] MEDIAN time=0.002425 min=0.002425 result=('22', '356', '813', '1026557') consistent=True
+[cuda_naive 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1000 1000 0 naive env={} -> best=22 i=356 j=813 checksum=1026557 time=0.013116
+[cuda_naive 1000x1000] MEDIAN time=0.013116 min=0.013116 result=('22', '356', '813', '1026557') consistent=True
+[cuda_tiled_32x1x32 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1000 1000 0 tiled 32 1 32 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.000931
+[cuda_tiled_32x1x32 1000x1000] MEDIAN time=0.000931 min=0.000931 result=('22', '356', '813', '1026557') consistent=True
+[cuda_tiled_64x4x128 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1000 1000 0 tiled 64 4 128 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.000762
+[cuda_tiled_64x4x128 1000x1000] MEDIAN time=0.000762 min=0.000762 result=('22', '356', '813', '1026557') consistent=True
+[cuda_tiled_32x16x64 1000x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1000 1000 0 tiled 32 16 64 env={} -> best=22 i=356 j=813 checksum=1026557 time=0.001966
+[cuda_tiled_32x16x64 1000x1000] MEDIAN time=0.001966 min=0.001966 result=('22', '356', '813', '1026557') consistent=True
+[seq 2000x3000] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 2000 3000 0 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.006000
+[seq 2000x3000] MEDIAN time=0.006000 min=0.006000 result=('24', '1994', '2135', '6187447') consistent=True
+[omp_diag 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 2000 3000 0 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.439000
+[omp_diag 2000x3000] MEDIAN time=0.439000 min=0.439000 result=('24', '1994', '2135', '6187447') consistent=True
+[omp_tile64 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 2000 3000 0 64 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.009000
+[omp_tile64 2000x3000] MEDIAN time=0.009000 min=0.009000 result=('24', '1994', '2135', '6187447') consistent=True
+[omp_tile7 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 2000 3000 0 7 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.069000
+[omp_tile7 2000x3000] MEDIAN time=0.069000 min=0.069000 result=('24', '1994', '2135', '6187447') consistent=True
+[mpi_P1 2000x3000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 2000 3000 0 16 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.005767
+[mpi_P1 2000x3000] MEDIAN time=0.005767 min=0.005767 result=('24', '1994', '2135', '6187447') consistent=True
+[mpi_P3 2000x3000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 2000 3000 0 16 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.002228
+[mpi_P3 2000x3000] MEDIAN time=0.002228 min=0.002228 result=('24', '1994', '2135', '6187447') consistent=True
+[mpi_P8 2000x3000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 2000 3000 0 100 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.002445
+[mpi_P8 2000x3000] MEDIAN time=0.002445 min=0.002445 result=('24', '1994', '2135', '6187447') consistent=True
+[hybrid_2x3 2000x3000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 2000 3000 0 16 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.009211
+[hybrid_2x3 2000x3000] MEDIAN time=0.009211 min=0.009211 result=('24', '1994', '2135', '6187447') consistent=True
+[hybrid_1x4 2000x3000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 2000 3000 0 16 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.010773
+[hybrid_1x4 2000x3000] MEDIAN time=0.010773 min=0.010773 result=('24', '1994', '2135', '6187447') consistent=True
+[cuda_naive 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 2000 3000 0 naive env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.032790
+[cuda_naive 2000x3000] MEDIAN time=0.032790 min=0.032790 result=('24', '1994', '2135', '6187447') consistent=True
+[cuda_tiled_32x1x32 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 2000 3000 0 tiled 32 1 32 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.002183
+[cuda_tiled_32x1x32 2000x3000] MEDIAN time=0.002183 min=0.002183 result=('24', '1994', '2135', '6187447') consistent=True
+[cuda_tiled_64x4x128 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 2000 3000 0 tiled 64 4 128 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.002097
+[cuda_tiled_64x4x128 2000x3000] MEDIAN time=0.002097 min=0.002097 result=('24', '1994', '2135', '6187447') consistent=True
+[cuda_tiled_32x16x64 2000x3000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 2000 3000 0 tiled 32 16 64 env={} -> best=24 i=1994 j=2135 checksum=6187447 time=0.005440
+[cuda_tiled_32x16x64 2000x3000] MEDIAN time=0.005440 min=0.005440 result=('24', '1994', '2135', '6187447') consistent=True
+[seq 20000x20000] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 20000 20000 0 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.426000
+[seq 20000x20000] MEDIAN time=0.426000 min=0.426000 result=('32', '4969', '18131', '411094352') consistent=True
+[omp_diag 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 20000 20000 0 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=3.609000
+[omp_diag 20000x20000] MEDIAN time=3.609000 min=3.609000 result=('32', '4969', '18131', '411094352') consistent=True
+[omp_tile64 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 20000 20000 0 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.132000
+[omp_tile64 20000x20000] MEDIAN time=0.132000 min=0.132000 result=('32', '4969', '18131', '411094352') consistent=True
+[omp_tile7 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 20000 20000 0 7 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=1.861000
+[omp_tile7 20000x20000] MEDIAN time=1.861000 min=1.861000 result=('32', '4969', '18131', '411094352') consistent=True
+[mpi_P1 20000x20000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 16 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.383330
+[mpi_P1 20000x20000] MEDIAN time=0.383330 min=0.383330 result=('32', '4969', '18131', '411094352') consistent=True
+[mpi_P3 20000x20000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 16 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.138274
+[mpi_P3 20000x20000] MEDIAN time=0.138274 min=0.138274 result=('32', '4969', '18131', '411094352') consistent=True
+[mpi_P8 20000x20000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 100 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.102601
+[mpi_P8 20000x20000] MEDIAN time=0.102601 min=0.102601 result=('32', '4969', '18131', '411094352') consistent=True
+[hybrid_2x3 20000x20000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 20000 20000 0 16 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.286586
+[hybrid_2x3 20000x20000] MEDIAN time=0.286586 min=0.286586 result=('32', '4969', '18131', '411094352') consistent=True
+[hybrid_1x4 20000x20000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 20000 20000 0 16 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.082977
+[hybrid_1x4 20000x20000] MEDIAN time=0.082977 min=0.082977 result=('32', '4969', '18131', '411094352') consistent=True
+[cuda_naive 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 20000 20000 0 naive env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.260143
+[cuda_naive 20000x20000] MEDIAN time=0.260143 min=0.260143 result=('32', '4969', '18131', '411094352') consistent=True
+[cuda_tiled_32x1x32 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 20000 20000 0 tiled 32 1 32 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.017913
+[cuda_tiled_32x1x32 20000x20000] MEDIAN time=0.017913 min=0.017913 result=('32', '4969', '18131', '411094352') consistent=True
+[cuda_tiled_64x4x128 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 20000 20000 0 tiled 64 4 128 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.014367
+[cuda_tiled_64x4x128 20000x20000] MEDIAN time=0.014367 min=0.014367 result=('32', '4969', '18131', '411094352') consistent=True
+[cuda_tiled_32x16x64 20000x20000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 20000 20000 0 tiled 32 16 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.033518
+[cuda_tiled_32x16x64 20000x20000] MEDIAN time=0.033518 min=0.033518 result=('32', '4969', '18131', '411094352') consistent=True
+[seq 1x1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 1 1 0 env={} -> best=0 i=1 j=1 checksum=0 time=0.000000
+[seq 1x1] MEDIAN time=0.000000 min=0.000000 result=('0', '1', '1', '0') consistent=True
+[omp_diag 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 1 1 0 env={} -> best=0 i=1 j=1 checksum=0 time=0.001000
+[omp_diag 1x1] MEDIAN time=0.001000 min=0.001000 result=('0', '1', '1', '0') consistent=True
+[omp_tile64 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1 1 0 64 env={} -> best=0 i=1 j=1 checksum=0 time=0.001000
+[omp_tile64 1x1] MEDIAN time=0.001000 min=0.001000 result=('0', '1', '1', '0') consistent=True
+[omp_tile7 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1 1 0 7 env={} -> best=0 i=1 j=1 checksum=0 time=0.001000
+[omp_tile7 1x1] MEDIAN time=0.001000 min=0.001000 result=('0', '1', '1', '0') consistent=True
+[mpi_P1 1x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.000001
+[mpi_P1 1x1] MEDIAN time=0.000001 min=0.000001 result=('0', '1', '1', '0') consistent=True
+[mpi_P3 1x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.000043
+[mpi_P3 1x1] MEDIAN time=0.000043 min=0.000043 result=('0', '1', '1', '0') consistent=True
+[mpi_P8 1x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1 1 0 100 env={} -> best=0 i=1 j=1 checksum=0 time=0.000215
+[mpi_P8 1x1] MEDIAN time=0.000215 min=0.000215 result=('0', '1', '1', '0') consistent=True
+[hybrid_2x3 1x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.104345
+[hybrid_2x3 1x1] MEDIAN time=0.104345 min=0.104345 result=('0', '1', '1', '0') consistent=True
+[hybrid_1x4 1x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.006363
+[hybrid_1x4 1x1] MEDIAN time=0.006363 min=0.006363 result=('0', '1', '1', '0') consistent=True
+[cuda_naive 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 1 0 naive env={} -> best=0 i=1 j=1 checksum=0 time=0.000036
+[cuda_naive 1x1] MEDIAN time=0.000036 min=0.000036 result=('0', '1', '1', '0') consistent=True
+[cuda_tiled_32x1x32 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 1 0 tiled 32 1 32 env={} -> best=0 i=1 j=1 checksum=0 time=0.000055
+[cuda_tiled_32x1x32 1x1] MEDIAN time=0.000055 min=0.000055 result=('0', '1', '1', '0') consistent=True
+[cuda_tiled_64x4x128 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 1 0 tiled 64 4 128 env={} -> best=0 i=1 j=1 checksum=0 time=0.000047
+[cuda_tiled_64x4x128 1x1] MEDIAN time=0.000047 min=0.000047 result=('0', '1', '1', '0') consistent=True
+[cuda_tiled_32x16x64 1x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 1 0 tiled 32 16 64 env={} -> best=0 i=1 j=1 checksum=0 time=0.000053
+[cuda_tiled_32x16x64 1x1] MEDIAN time=0.000053 min=0.000053 result=('0', '1', '1', '0') consistent=True
+[seq 1x7] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 1 7 0 env={} -> best=2 i=1 j=2 checksum=2 time=0.000000
+[seq 1x7] MEDIAN time=0.000000 min=0.000000 result=('2', '1', '2', '2') consistent=True
+[omp_diag 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 1 7 0 env={} -> best=2 i=1 j=2 checksum=2 time=0.001000
+[omp_diag 1x7] MEDIAN time=0.001000 min=0.001000 result=('2', '1', '2', '2') consistent=True
+[omp_tile64 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1 7 0 64 env={} -> best=2 i=1 j=2 checksum=2 time=0.001000
+[omp_tile64 1x7] MEDIAN time=0.001000 min=0.001000 result=('2', '1', '2', '2') consistent=True
+[omp_tile7 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1 7 0 7 env={} -> best=2 i=1 j=2 checksum=2 time=0.001000
+[omp_tile7 1x7] MEDIAN time=0.001000 min=0.001000 result=('2', '1', '2', '2') consistent=True
+[mpi_P1 1x7] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1 7 0 16 env={} -> best=2 i=1 j=2 checksum=2 time=0.000000
+[mpi_P1 1x7] MEDIAN time=0.000000 min=0.000000 result=('2', '1', '2', '2') consistent=True
+[mpi_P3 1x7] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1 7 0 16 env={} -> best=2 i=1 j=2 checksum=2 time=0.000055
+[mpi_P3 1x7] MEDIAN time=0.000055 min=0.000055 result=('2', '1', '2', '2') consistent=True
+[mpi_P8 1x7] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1 7 0 100 env={} -> best=2 i=1 j=2 checksum=2 time=0.000131
+[mpi_P8 1x7] MEDIAN time=0.000131 min=0.000131 result=('2', '1', '2', '2') consistent=True
+[hybrid_2x3 1x7] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1 7 0 16 env={} -> best=2 i=1 j=2 checksum=2 time=0.010149
+[hybrid_2x3 1x7] MEDIAN time=0.010149 min=0.010149 result=('2', '1', '2', '2') consistent=True
+[hybrid_1x4 1x7] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1 7 0 16 env={} -> best=2 i=1 j=2 checksum=2 time=0.004719
+[hybrid_1x4 1x7] MEDIAN time=0.004719 min=0.004719 result=('2', '1', '2', '2') consistent=True
+[cuda_naive 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 7 0 naive env={} -> best=2 i=1 j=2 checksum=2 time=0.000078
+[cuda_naive 1x7] MEDIAN time=0.000078 min=0.000078 result=('2', '1', '2', '2') consistent=True
+[cuda_tiled_32x1x32 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 7 0 tiled 32 1 32 env={} -> best=2 i=1 j=2 checksum=2 time=0.000044
+[cuda_tiled_32x1x32 1x7] MEDIAN time=0.000044 min=0.000044 result=('2', '1', '2', '2') consistent=True
+[cuda_tiled_64x4x128 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 7 0 tiled 64 4 128 env={} -> best=2 i=1 j=2 checksum=2 time=0.000044
+[cuda_tiled_64x4x128 1x7] MEDIAN time=0.000044 min=0.000044 result=('2', '1', '2', '2') consistent=True
+[cuda_tiled_32x16x64 1x7] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1 7 0 tiled 32 16 64 env={} -> best=2 i=1 j=2 checksum=2 time=0.000049
+[cuda_tiled_32x16x64 1x7] MEDIAN time=0.000049 min=0.000049 result=('2', '1', '2', '2') consistent=True
+[seq 7x1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 7 1 0 env={} -> best=0 i=1 j=1 checksum=0 time=0.000000
+[seq 7x1] MEDIAN time=0.000000 min=0.000000 result=('0', '1', '1', '0') consistent=True
+[omp_diag 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 7 1 0 env={} -> best=0 i=1 j=1 checksum=0 time=0.002000
+[omp_diag 7x1] MEDIAN time=0.002000 min=0.002000 result=('0', '1', '1', '0') consistent=True
+[omp_tile64 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 7 1 0 64 env={} -> best=0 i=1 j=1 checksum=0 time=0.001000
+[omp_tile64 7x1] MEDIAN time=0.001000 min=0.001000 result=('0', '1', '1', '0') consistent=True
+[omp_tile7 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 7 1 0 7 env={} -> best=0 i=1 j=1 checksum=0 time=0.001000
+[omp_tile7 7x1] MEDIAN time=0.001000 min=0.001000 result=('0', '1', '1', '0') consistent=True
+[mpi_P1 7x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 7 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.000001
+[mpi_P1 7x1] MEDIAN time=0.000001 min=0.000001 result=('0', '1', '1', '0') consistent=True
+[mpi_P3 7x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 7 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.000049
+[mpi_P3 7x1] MEDIAN time=0.000049 min=0.000049 result=('0', '1', '1', '0') consistent=True
+[mpi_P8 7x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 7 1 0 100 env={} -> best=0 i=1 j=1 checksum=0 time=0.000104
+[mpi_P8 7x1] MEDIAN time=0.000104 min=0.000104 result=('0', '1', '1', '0') consistent=True
+[hybrid_2x3 7x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 7 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.040475
+[hybrid_2x3 7x1] MEDIAN time=0.040475 min=0.040475 result=('0', '1', '1', '0') consistent=True
+[hybrid_1x4 7x1] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 7 1 0 16 env={} -> best=0 i=1 j=1 checksum=0 time=0.005261
+[hybrid_1x4 7x1] MEDIAN time=0.005261 min=0.005261 result=('0', '1', '1', '0') consistent=True
+[cuda_naive 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 7 1 0 naive env={} -> best=0 i=1 j=1 checksum=0 time=0.000076
+[cuda_naive 7x1] MEDIAN time=0.000076 min=0.000076 result=('0', '1', '1', '0') consistent=True
+[cuda_tiled_32x1x32 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 7 1 0 tiled 32 1 32 env={} -> best=0 i=1 j=1 checksum=0 time=0.000043
+[cuda_tiled_32x1x32 7x1] MEDIAN time=0.000043 min=0.000043 result=('0', '1', '1', '0') consistent=True
+[cuda_tiled_64x4x128 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 7 1 0 tiled 64 4 128 env={} -> best=0 i=1 j=1 checksum=0 time=0.000048
+[cuda_tiled_64x4x128 7x1] MEDIAN time=0.000048 min=0.000048 result=('0', '1', '1', '0') consistent=True
+[cuda_tiled_32x16x64 7x1] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 7 1 0 tiled 32 16 64 env={} -> best=0 i=1 j=1 checksum=0 time=0.000050
+[cuda_tiled_32x16x64 7x1] MEDIAN time=0.000050 min=0.000050 result=('0', '1', '1', '0') consistent=True
+[seq 5x3] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 5 3 0 env={} -> best=2 i=1 j=2 checksum=8 time=0.000000
+[seq 5x3] MEDIAN time=0.000000 min=0.000000 result=('2', '1', '2', '8') consistent=True
+[omp_diag 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 5 3 0 env={} -> best=2 i=1 j=2 checksum=8 time=0.001000
+[omp_diag 5x3] MEDIAN time=0.001000 min=0.001000 result=('2', '1', '2', '8') consistent=True
+[omp_tile64 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 5 3 0 64 env={} -> best=2 i=1 j=2 checksum=8 time=0.001000
+[omp_tile64 5x3] MEDIAN time=0.001000 min=0.001000 result=('2', '1', '2', '8') consistent=True
+[omp_tile7 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 5 3 0 7 env={} -> best=2 i=1 j=2 checksum=8 time=0.001000
+[omp_tile7 5x3] MEDIAN time=0.001000 min=0.001000 result=('2', '1', '2', '8') consistent=True
+[mpi_P1 5x3] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 5 3 0 16 env={} -> best=2 i=1 j=2 checksum=8 time=0.000000
+[mpi_P1 5x3] MEDIAN time=0.000000 min=0.000000 result=('2', '1', '2', '8') consistent=True
+[mpi_P3 5x3] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 5 3 0 16 env={} -> best=2 i=1 j=2 checksum=8 time=0.000048
+[mpi_P3 5x3] MEDIAN time=0.000048 min=0.000048 result=('2', '1', '2', '8') consistent=True
+[mpi_P8 5x3] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 5 3 0 100 env={} -> best=2 i=1 j=2 checksum=8 time=0.000104
+[mpi_P8 5x3] MEDIAN time=0.000104 min=0.000104 result=('2', '1', '2', '8') consistent=True
+[hybrid_2x3 5x3] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 5 3 0 16 env={} -> best=2 i=1 j=2 checksum=8 time=0.007090
+[hybrid_2x3 5x3] MEDIAN time=0.007090 min=0.007090 result=('2', '1', '2', '8') consistent=True
+[hybrid_1x4 5x3] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 5 3 0 16 env={} -> best=2 i=1 j=2 checksum=8 time=0.004517
+[hybrid_1x4 5x3] MEDIAN time=0.004517 min=0.004517 result=('2', '1', '2', '8') consistent=True
+[cuda_naive 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 5 3 0 naive env={} -> best=2 i=1 j=2 checksum=8 time=0.000077
+[cuda_naive 5x3] MEDIAN time=0.000077 min=0.000077 result=('2', '1', '2', '8') consistent=True
+[cuda_tiled_32x1x32 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 5 3 0 tiled 32 1 32 env={} -> best=2 i=1 j=2 checksum=8 time=0.000041
+[cuda_tiled_32x1x32 5x3] MEDIAN time=0.000041 min=0.000041 result=('2', '1', '2', '8') consistent=True
+[cuda_tiled_64x4x128 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 5 3 0 tiled 64 4 128 env={} -> best=2 i=1 j=2 checksum=8 time=0.000045
+[cuda_tiled_64x4x128 5x3] MEDIAN time=0.000045 min=0.000045 result=('2', '1', '2', '8') consistent=True
+[cuda_tiled_32x16x64 5x3] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 5 3 0 tiled 32 16 64 env={} -> best=2 i=1 j=2 checksum=8 time=0.000043
+[cuda_tiled_32x16x64 5x3] MEDIAN time=0.000043 min=0.000043 result=('2', '1', '2', '8') consistent=True
+[seq 13x1000] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 13 1000 0 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000000
+[seq 13x1000] MEDIAN time=0.000000 min=0.000000 result=('12', '6', '414', '11402') consistent=True
+[omp_diag 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 13 1000 0 env={} -> best=12 i=6 j=414 checksum=11402 time=0.086000
+[omp_diag 13x1000] MEDIAN time=0.086000 min=0.086000 result=('12', '6', '414', '11402') consistent=True
+[omp_tile64 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 13 1000 0 64 env={} -> best=12 i=6 j=414 checksum=11402 time=0.002000
+[omp_tile64 13x1000] MEDIAN time=0.002000 min=0.002000 result=('12', '6', '414', '11402') consistent=True
+[omp_tile7 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 13 1000 0 7 env={} -> best=12 i=6 j=414 checksum=11402 time=0.013000
+[omp_tile7 13x1000] MEDIAN time=0.013000 min=0.013000 result=('12', '6', '414', '11402') consistent=True
+[mpi_P1 13x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 13 1000 0 16 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000013
+[mpi_P1 13x1000] MEDIAN time=0.000013 min=0.000013 result=('12', '6', '414', '11402') consistent=True
+[mpi_P3 13x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 13 1000 0 16 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000049
+[mpi_P3 13x1000] MEDIAN time=0.000049 min=0.000049 result=('12', '6', '414', '11402') consistent=True
+[mpi_P8 13x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 13 1000 0 100 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000157
+[mpi_P8 13x1000] MEDIAN time=0.000157 min=0.000157 result=('12', '6', '414', '11402') consistent=True
+[hybrid_2x3 13x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 13 1000 0 16 env={} -> best=12 i=6 j=414 checksum=11402 time=0.072377
+[hybrid_2x3 13x1000] MEDIAN time=0.072377 min=0.072377 result=('12', '6', '414', '11402') consistent=True
+[hybrid_1x4 13x1000] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 13 1000 0 16 env={} -> best=12 i=6 j=414 checksum=11402 time=0.006627
+[hybrid_1x4 13x1000] MEDIAN time=0.006627 min=0.006627 result=('12', '6', '414', '11402') consistent=True
+[cuda_naive 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 13 1000 0 naive env={} -> best=12 i=6 j=414 checksum=11402 time=0.006789
+[cuda_naive 13x1000] MEDIAN time=0.006789 min=0.006789 result=('12', '6', '414', '11402') consistent=True
+[cuda_tiled_32x1x32 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 13 1000 0 tiled 32 1 32 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000424
+[cuda_tiled_32x1x32 13x1000] MEDIAN time=0.000424 min=0.000424 result=('12', '6', '414', '11402') consistent=True
+[cuda_tiled_64x4x128 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 13 1000 0 tiled 64 4 128 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000417
+[cuda_tiled_64x4x128 13x1000] MEDIAN time=0.000417 min=0.000417 result=('12', '6', '414', '11402') consistent=True
+[cuda_tiled_32x16x64 13x1000] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 13 1000 0 tiled 32 16 64 env={} -> best=12 i=6 j=414 checksum=11402 time=0.000955
+[cuda_tiled_32x16x64 13x1000] MEDIAN time=0.000955 min=0.000955 result=('12', '6', '414', '11402') consistent=True
+[seq 1001x17] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 1001 17 0 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000000
+[seq 1001x17] MEDIAN time=0.000000 min=0.000000 result=('12', '352', '16', '13809') consistent=True
+[omp_diag 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 1001 17 0 env={} -> best=12 i=352 j=16 checksum=13809 time=0.097000
+[omp_diag 1001x17] MEDIAN time=0.097000 min=0.097000 result=('12', '352', '16', '13809') consistent=True
+[omp_tile64 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1001 17 0 64 env={} -> best=12 i=352 j=16 checksum=13809 time=0.002000
+[omp_tile64 1001x17] MEDIAN time=0.002000 min=0.002000 result=('12', '352', '16', '13809') consistent=True
+[omp_tile7 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1001 17 0 7 env={} -> best=12 i=352 j=16 checksum=13809 time=0.014000
+[omp_tile7 1001x17] MEDIAN time=0.014000 min=0.014000 result=('12', '352', '16', '13809') consistent=True
+[mpi_P1 1001x17] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1001 17 0 16 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000018
+[mpi_P1 1001x17] MEDIAN time=0.000018 min=0.000018 result=('12', '352', '16', '13809') consistent=True
+[mpi_P3 1001x17] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1001 17 0 16 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000070
+[mpi_P3 1001x17] MEDIAN time=0.000070 min=0.000070 result=('12', '352', '16', '13809') consistent=True
+[mpi_P8 1001x17] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1001 17 0 100 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000188
+[mpi_P8 1001x17] MEDIAN time=0.000188 min=0.000188 result=('12', '352', '16', '13809') consistent=True
+[hybrid_2x3 1001x17] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1001 17 0 16 env={} -> best=12 i=352 j=16 checksum=13809 time=0.008910
+[hybrid_2x3 1001x17] MEDIAN time=0.008910 min=0.008910 result=('12', '352', '16', '13809') consistent=True
+[hybrid_1x4 1001x17] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1001 17 0 16 env={} -> best=12 i=352 j=16 checksum=13809 time=0.005551
+[hybrid_1x4 1001x17] MEDIAN time=0.005551 min=0.005551 result=('12', '352', '16', '13809') consistent=True
+[cuda_naive 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1001 17 0 naive env={} -> best=12 i=352 j=16 checksum=13809 time=0.006625
+[cuda_naive 1001x17] MEDIAN time=0.006625 min=0.006625 result=('12', '352', '16', '13809') consistent=True
+[cuda_tiled_32x1x32 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1001 17 0 tiled 32 1 32 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000450
+[cuda_tiled_32x1x32 1001x17] MEDIAN time=0.000450 min=0.000450 result=('12', '352', '16', '13809') consistent=True
+[cuda_tiled_64x4x128 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1001 17 0 tiled 64 4 128 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000169
+[cuda_tiled_64x4x128 1001x17] MEDIAN time=0.000169 min=0.000169 result=('12', '352', '16', '13809') consistent=True
+[cuda_tiled_32x16x64 1001x17] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1001 17 0 tiled 32 16 64 env={} -> best=12 i=352 j=16 checksum=13809 time=0.000173
+[cuda_tiled_32x16x64 1001x17] MEDIAN time=0.000173 min=0.000173 result=('12', '352', '16', '13809') consistent=True
+[seq 997x1013] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 997 1013 0 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.001000
+[seq 997x1013] MEDIAN time=0.001000 min=0.001000 result=('22', '356', '813', '1034739') consistent=True
+[omp_diag 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 997 1013 0 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.187000
+[omp_diag 997x1013] MEDIAN time=0.187000 min=0.187000 result=('22', '356', '813', '1034739') consistent=True
+[omp_tile64 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 997 1013 0 64 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.004000
+[omp_tile64 997x1013] MEDIAN time=0.004000 min=0.004000 result=('22', '356', '813', '1034739') consistent=True
+[omp_tile7 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 997 1013 0 7 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.030000
+[omp_tile7 997x1013] MEDIAN time=0.030000 min=0.030000 result=('22', '356', '813', '1034739') consistent=True
+[mpi_P1 997x1013] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 997 1013 0 16 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.001006
+[mpi_P1 997x1013] MEDIAN time=0.001006 min=0.001006 result=('22', '356', '813', '1034739') consistent=True
+[mpi_P3 997x1013] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 997 1013 0 16 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.000416
+[mpi_P3 997x1013] MEDIAN time=0.000416 min=0.000416 result=('22', '356', '813', '1034739') consistent=True
+[mpi_P8 997x1013] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 997 1013 0 100 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.000618
+[mpi_P8 997x1013] MEDIAN time=0.000618 min=0.000618 result=('22', '356', '813', '1034739') consistent=True
+[hybrid_2x3 997x1013] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 997 1013 0 16 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.131389
+[hybrid_2x3 997x1013] MEDIAN time=0.131389 min=0.131389 result=('22', '356', '813', '1034739') consistent=True
+[hybrid_1x4 997x1013] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 997 1013 0 16 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.008538
+[hybrid_1x4 997x1013] MEDIAN time=0.008538 min=0.008538 result=('22', '356', '813', '1034739') consistent=True
+[cuda_naive 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 997 1013 0 naive env={} -> best=22 i=356 j=813 checksum=1034739 time=0.013217
+[cuda_naive 997x1013] MEDIAN time=0.013217 min=0.013217 result=('22', '356', '813', '1034739') consistent=True
+[cuda_tiled_32x1x32 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 997 1013 0 tiled 32 1 32 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.000944
+[cuda_tiled_32x1x32 997x1013] MEDIAN time=0.000944 min=0.000944 result=('22', '356', '813', '1034739') consistent=True
+[cuda_tiled_64x4x128 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 997 1013 0 tiled 64 4 128 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.000779
+[cuda_tiled_64x4x128 997x1013] MEDIAN time=0.000779 min=0.000779 result=('22', '356', '813', '1034739') consistent=True
+[cuda_tiled_32x16x64 997x1013] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 997 1013 0 tiled 32 16 64 env={} -> best=22 i=356 j=813 checksum=1034739 time=0.002024
+[cuda_tiled_32x16x64 997x1013] MEDIAN time=0.002024 min=0.002024 result=('22', '356', '813', '1034739') consistent=True
+[seq 4097x129] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 4097 129 0 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.000000
+[seq 4097x129] MEDIAN time=0.000000 min=0.000000 result=('20', '2695', '67', '540103') consistent=True
+[omp_diag 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 4097 129 0 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.401000
+[omp_diag 4097x129] MEDIAN time=0.401000 min=0.401000 result=('20', '2695', '67', '540103') consistent=True
+[omp_tile64 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 4097 129 0 64 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.007000
+[omp_tile64 4097x129] MEDIAN time=0.007000 min=0.007000 result=('20', '2695', '67', '540103') consistent=True
+[omp_tile7 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 4097 129 0 7 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.057000
+[omp_tile7 4097x129] MEDIAN time=0.057000 min=0.057000 result=('20', '2695', '67', '540103') consistent=True
+[mpi_P1 4097x129] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 4097 129 0 16 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.000489
+[mpi_P1 4097x129] MEDIAN time=0.000489 min=0.000489 result=('20', '2695', '67', '540103') consistent=True
+[mpi_P3 4097x129] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 4097 129 0 16 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.000318
+[mpi_P3 4097x129] MEDIAN time=0.000318 min=0.000318 result=('20', '2695', '67', '540103') consistent=True
+[mpi_P8 4097x129] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 4097 129 0 100 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.000531
+[mpi_P8 4097x129] MEDIAN time=0.000531 min=0.000531 result=('20', '2695', '67', '540103') consistent=True
+[hybrid_2x3 4097x129] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 4097 129 0 16 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.105288
+[hybrid_2x3 4097x129] MEDIAN time=0.105288 min=0.105288 result=('20', '2695', '67', '540103') consistent=True
+[hybrid_1x4 4097x129] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 4097 129 0 16 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.001328
+[hybrid_1x4 4097x129] MEDIAN time=0.001328 min=0.001328 result=('20', '2695', '67', '540103') consistent=True
+[cuda_naive 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 4097 129 0 naive env={} -> best=20 i=2695 j=67 checksum=540103 time=0.027930
+[cuda_naive 4097x129] MEDIAN time=0.027930 min=0.027930 result=('20', '2695', '67', '540103') consistent=True
+[cuda_tiled_32x1x32 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 4097 129 0 tiled 32 1 32 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.002077
+[cuda_tiled_32x1x32 4097x129] MEDIAN time=0.002077 min=0.002077 result=('20', '2695', '67', '540103') consistent=True
+[cuda_tiled_64x4x128 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 4097 129 0 tiled 64 4 128 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.001148
+[cuda_tiled_64x4x128 4097x129] MEDIAN time=0.001148 min=0.001148 result=('20', '2695', '67', '540103') consistent=True
+[cuda_tiled_32x16x64 4097x129] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 4097 129 0 tiled 32 16 64 env={} -> best=20 i=2695 j=67 checksum=540103 time=0.001073
+[cuda_tiled_32x16x64 4097x129] MEDIAN time=0.001073 min=0.001073 result=('20', '2695', '67', '540103') consistent=True
+[seq 1500x1500] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 1500 1500 0 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.003000
+[seq 1500x1500] MEDIAN time=0.003000 min=0.003000 result=('22', '356', '813', '2313171') consistent=True
+[omp_diag 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_diag.exe 1500 1500 0 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.289000
+[omp_diag 1500x1500] MEDIAN time=0.289000 min=0.289000 result=('22', '356', '813', '2313171') consistent=True
+[omp_tile64 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1500 1500 0 64 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.005000
+[omp_tile64 1500x1500] MEDIAN time=0.005000 min=0.005000 result=('22', '356', '813', '2313171') consistent=True
+[omp_tile7 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_tile.exe 1500 1500 0 7 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.045000
+[omp_tile7 1500x1500] MEDIAN time=0.045000 min=0.045000 result=('22', '356', '813', '2313171') consistent=True
+[mpi_P1 1500x1500] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1500 1500 0 16 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.002134
+[mpi_P1 1500x1500] MEDIAN time=0.002134 min=0.002134 result=('22', '356', '813', '2313171') consistent=True
+[mpi_P3 1500x1500] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 3 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1500 1500 0 16 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.000890
+[mpi_P3 1500x1500] MEDIAN time=0.000890 min=0.000890 result=('22', '356', '813', '2313171') consistent=True
+[mpi_P8 1500x1500] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 1500 1500 0 100 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.001165
+[mpi_P8 1500x1500] MEDIAN time=0.001165 min=0.001165 result=('22', '356', '813', '2313171') consistent=True
+[hybrid_2x3 1500x1500] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1500 1500 0 16 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.007991
+[hybrid_2x3 1500x1500] MEDIAN time=0.007991 min=0.007991 result=('22', '356', '813', '2313171') consistent=True
+[hybrid_1x4 1500x1500] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_hybrid.exe 1500 1500 0 16 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.006594
+[hybrid_1x4 1500x1500] MEDIAN time=0.006594 min=0.006594 result=('22', '356', '813', '2313171') consistent=True
+[cuda_naive 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1500 1500 0 naive env={} -> best=22 i=356 j=813 checksum=2313171 time=0.019528
+[cuda_naive 1500x1500] MEDIAN time=0.019528 min=0.019528 result=('22', '356', '813', '2313171') consistent=True
+[cuda_tiled_32x1x32 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1500 1500 0 tiled 32 1 32 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.001353
+[cuda_tiled_32x1x32 1500x1500] MEDIAN time=0.001353 min=0.001353 result=('22', '356', '813', '2313171') consistent=True
+[cuda_tiled_64x4x128 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1500 1500 0 tiled 64 4 128 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.001168
+[cuda_tiled_64x4x128 1500x1500] MEDIAN time=0.001168 min=0.001168 result=('22', '356', '813', '2313171') consistent=True
+[cuda_tiled_32x16x64 1500x1500] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 1500 1500 0 tiled 32 16 64 env={} -> best=22 i=356 j=813 checksum=2313171 time=0.002855
+[cuda_tiled_32x16x64 1500x1500] MEDIAN time=0.002855 min=0.002855 result=('22', '356', '813', '2313171') consistent=True

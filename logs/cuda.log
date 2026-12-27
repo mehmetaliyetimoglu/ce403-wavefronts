@@ -1,0 +1,300 @@
+[naive] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 naive env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.241886
+[naive] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 naive env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.806750
+[naive] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 naive env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.930121
+[naive] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 naive env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.811495
+[naive] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 naive env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=2.650191
+[naive] MEDIAN time=2.806750 min=2.241886 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=32 TW=32] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.205928
+[tiled K=1 T=32 TW=32] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.197839
+[tiled K=1 T=32 TW=32] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.252340
+[tiled K=1 T=32 TW=32] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.214481
+[tiled K=1 T=32 TW=32] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.200589
+[tiled K=1 T=32 TW=32] MEDIAN time=0.205928 min=0.197839 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=32 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.150877
+[tiled K=1 T=32 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.149049
+[tiled K=1 T=32 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.149438
+[tiled K=1 T=32 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.149157
+[tiled K=1 T=32 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.149372
+[tiled K=1 T=32 TW=64] MEDIAN time=0.149372 min=0.149049 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=32 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.126058
+[tiled K=1 T=32 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.125954
+[tiled K=1 T=32 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.126365
+[tiled K=1 T=32 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.126368
+[tiled K=1 T=32 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.125968
+[tiled K=1 T=32 TW=128] MEDIAN time=0.126058 min=0.125954 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=32 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.157316
+[tiled K=1 T=32 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.157363
+[tiled K=1 T=32 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.157509
+[tiled K=1 T=32 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.157425
+[tiled K=1 T=32 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.157366
+[tiled K=1 T=32 TW=256] MEDIAN time=0.157366 min=0.157316 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=64 TW=32] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.204563
+[tiled K=1 T=64 TW=32] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.203142
+[tiled K=1 T=64 TW=32] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.206137
+[tiled K=1 T=64 TW=32] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.205044
+[tiled K=1 T=64 TW=32] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.204199
+[tiled K=1 T=64 TW=32] MEDIAN time=0.204563 min=0.203142 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=64 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146657
+[tiled K=1 T=64 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146820
+[tiled K=1 T=64 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146916
+[tiled K=1 T=64 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146689
+[tiled K=1 T=64 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148436
+[tiled K=1 T=64 TW=64] MEDIAN time=0.146820 min=0.146657 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=64 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.121246
+[tiled K=1 T=64 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.121237
+[tiled K=1 T=64 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.121263
+[tiled K=1 T=64 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.121648
+[tiled K=1 T=64 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.121186
+[tiled K=1 T=64 TW=128] MEDIAN time=0.121246 min=0.121186 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=64 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.114220
+[tiled K=1 T=64 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.114164
+[tiled K=1 T=64 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.114143
+[tiled K=1 T=64 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.114107
+[tiled K=1 T=64 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.114146
+[tiled K=1 T=64 TW=256] MEDIAN time=0.114146 min=0.114107 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=128 TW=32] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.234864
+[tiled K=1 T=128 TW=32] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.235389
+[tiled K=1 T=128 TW=32] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.234645
+[tiled K=1 T=128 TW=32] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.234606
+[tiled K=1 T=128 TW=32] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.234571
+[tiled K=1 T=128 TW=32] MEDIAN time=0.234645 min=0.234571 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=128 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155763
+[tiled K=1 T=128 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155712
+[tiled K=1 T=128 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155753
+[tiled K=1 T=128 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155786
+[tiled K=1 T=128 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155710
+[tiled K=1 T=128 TW=64] MEDIAN time=0.155753 min=0.155710 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=128 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118326
+[tiled K=1 T=128 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118300
+[tiled K=1 T=128 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118377
+[tiled K=1 T=128 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118381
+[tiled K=1 T=128 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118308
+[tiled K=1 T=128 TW=128] MEDIAN time=0.118326 min=0.118300 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=128 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.101788
+[tiled K=1 T=128 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.102139
+[tiled K=1 T=128 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.101738
+[tiled K=1 T=128 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.101717
+[tiled K=1 T=128 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.108332
+[tiled K=1 T=128 TW=256] MEDIAN time=0.101788 min=0.101717 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=256 TW=32] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.375552
+[tiled K=1 T=256 TW=32] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.442855
+[tiled K=1 T=256 TW=32] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.377273
+[tiled K=1 T=256 TW=32] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.378857
+[tiled K=1 T=256 TW=32] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 32 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.375638
+[tiled K=1 T=256 TW=32] MEDIAN time=0.377273 min=0.375552 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=256 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.218163
+[tiled K=1 T=256 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.218475
+[tiled K=1 T=256 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.220686
+[tiled K=1 T=256 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.216284
+[tiled K=1 T=256 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.214791
+[tiled K=1 T=256 TW=64] MEDIAN time=0.218163 min=0.214791 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=256 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.143594
+[tiled K=1 T=256 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.142937
+[tiled K=1 T=256 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.152169
+[tiled K=1 T=256 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.168259
+[tiled K=1 T=256 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.143015
+[tiled K=1 T=256 TW=128] MEDIAN time=0.143594 min=0.142937 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=1 T=256 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.111883
+[tiled K=1 T=256 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.111349
+[tiled K=1 T=256 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.111326
+[tiled K=1 T=256 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.111335
+[tiled K=1 T=256 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 256 1 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.111305
+[tiled K=1 T=256 TW=256] MEDIAN time=0.111335 min=0.111305 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=32 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.128896
+[tiled K=2 T=32 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.128196
+[tiled K=2 T=32 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.128854
+[tiled K=2 T=32 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.130555
+[tiled K=2 T=32 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.128273
+[tiled K=2 T=32 TW=64] MEDIAN time=0.128854 min=0.128196 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=32 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110537
+[tiled K=2 T=32 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110895
+[tiled K=2 T=32 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110651
+[tiled K=2 T=32 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.115142
+[tiled K=2 T=32 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.127707
+[tiled K=2 T=32 TW=128] MEDIAN time=0.110895 min=0.110537 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=32 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.140990
+[tiled K=2 T=32 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.125116
+[tiled K=2 T=32 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155458
+[tiled K=2 T=32 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146309
+[tiled K=2 T=32 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.152123
+[tiled K=2 T=32 TW=256] MEDIAN time=0.146309 min=0.125116 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=32 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.135281
+[tiled K=4 T=32 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.127086
+[tiled K=4 T=32 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.126327
+[tiled K=4 T=32 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.130998
+[tiled K=4 T=32 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.121822
+[tiled K=4 T=32 TW=64] MEDIAN time=0.127086 min=0.121822 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=32 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.107956
+[tiled K=4 T=32 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104790
+[tiled K=4 T=32 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.100877
+[tiled K=4 T=32 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.098987
+[tiled K=4 T=32 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.099416
+[tiled K=4 T=32 TW=128] MEDIAN time=0.100877 min=0.098987 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=32 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110178
+[tiled K=4 T=32 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.108965
+[tiled K=4 T=32 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.112797
+[tiled K=4 T=32 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.108618
+[tiled K=4 T=32 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.108529
+[tiled K=4 T=32 TW=256] MEDIAN time=0.108965 min=0.108529 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=32 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.119888
+[tiled K=8 T=32 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.119804
+[tiled K=8 T=32 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.122822
+[tiled K=8 T=32 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.119724
+[tiled K=8 T=32 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.119330
+[tiled K=8 T=32 TW=64] MEDIAN time=0.119804 min=0.119330 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=32 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.107970
+[tiled K=8 T=32 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.108132
+[tiled K=8 T=32 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.107814
+[tiled K=8 T=32 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.107787
+[tiled K=8 T=32 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.107784
+[tiled K=8 T=32 TW=128] MEDIAN time=0.107814 min=0.107784 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=32 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.117455
+[tiled K=8 T=32 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.117632
+[tiled K=8 T=32 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.117606
+[tiled K=8 T=32 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.117441
+[tiled K=8 T=32 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118059
+[tiled K=8 T=32 TW=256] MEDIAN time=0.117606 min=0.117441 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=16 T=32 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.186961
+[tiled K=16 T=32 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.187456
+[tiled K=16 T=32 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.188088
+[tiled K=16 T=32 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.186262
+[tiled K=16 T=32 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.184160
+[tiled K=16 T=32 TW=64] MEDIAN time=0.186961 min=0.184160 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=16 T=32 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.192988
+[tiled K=16 T=32 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.193819
+[tiled K=16 T=32 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.177810
+[tiled K=16 T=32 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.182457
+[tiled K=16 T=32 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.170801
+[tiled K=16 T=32 TW=128] MEDIAN time=0.182457 min=0.170801 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=16 T=32 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.171650
+[tiled K=16 T=32 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.169813
+[tiled K=16 T=32 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.169871
+[tiled K=16 T=32 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.171611
+[tiled K=16 T=32 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 32 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.169561
+[tiled K=16 T=32 TW=256] MEDIAN time=0.169871 min=0.169561 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=64 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148660
+[tiled K=2 T=64 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148621
+[tiled K=2 T=64 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146959
+[tiled K=2 T=64 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.146600
+[tiled K=2 T=64 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148628
+[tiled K=2 T=64 TW=64] MEDIAN time=0.148621 min=0.146600 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=64 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118870
+[tiled K=2 T=64 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118966
+[tiled K=2 T=64 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118547
+[tiled K=2 T=64 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118811
+[tiled K=2 T=64 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.118453
+[tiled K=2 T=64 TW=128] MEDIAN time=0.118811 min=0.118453 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=64 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110178
+[tiled K=2 T=64 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110140
+[tiled K=2 T=64 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.107997
+[tiled K=2 T=64 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.110232
+[tiled K=2 T=64 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.116243
+[tiled K=2 T=64 TW=256] MEDIAN time=0.110178 min=0.107997 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=64 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.145290
+[tiled K=4 T=64 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.154033
+[tiled K=4 T=64 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.153383
+[tiled K=4 T=64 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.150887
+[tiled K=4 T=64 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.143626
+[tiled K=4 T=64 TW=64] MEDIAN time=0.150887 min=0.143626 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=64 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.113304
+[tiled K=4 T=64 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.113364
+[tiled K=4 T=64 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.111768
+[tiled K=4 T=64 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.109600
+[tiled K=4 T=64 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.102850
+[tiled K=4 T=64 TW=128] MEDIAN time=0.111768 min=0.102850 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=64 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.093659
+[tiled K=4 T=64 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.093707
+[tiled K=4 T=64 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.093703
+[tiled K=4 T=64 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.093706
+[tiled K=4 T=64 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.093999
+[tiled K=4 T=64 TW=256] MEDIAN time=0.093706 min=0.093659 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=64 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148470
+[tiled K=8 T=64 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.152880
+[tiled K=8 T=64 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148684
+[tiled K=8 T=64 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148516
+[tiled K=8 T=64 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.148457
+[tiled K=8 T=64 TW=64] MEDIAN time=0.148516 min=0.148457 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=64 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.113794
+[tiled K=8 T=64 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.114039
+[tiled K=8 T=64 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.113632
+[tiled K=8 T=64 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.113610
+[tiled K=8 T=64 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.113637
+[tiled K=8 T=64 TW=128] MEDIAN time=0.113637 min=0.113610 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=64 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.103773
+[tiled K=8 T=64 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.103745
+[tiled K=8 T=64 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.103743
+[tiled K=8 T=64 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.103728
+[tiled K=8 T=64 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.103766
+[tiled K=8 T=64 TW=256] MEDIAN time=0.103745 min=0.103728 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=16 T=64 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.237477
+[tiled K=16 T=64 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.237400
+[tiled K=16 T=64 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.237502
+[tiled K=16 T=64 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.237440
+[tiled K=16 T=64 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.237479
+[tiled K=16 T=64 TW=64] MEDIAN time=0.237477 min=0.237400 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=16 T=64 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.178023
+[tiled K=16 T=64 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.178085
+[tiled K=16 T=64 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.177873
+[tiled K=16 T=64 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.177726
+[tiled K=16 T=64 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.177735
+[tiled K=16 T=64 TW=128] MEDIAN time=0.177873 min=0.177726 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=16 T=64 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155145
+[tiled K=16 T=64 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155366
+[tiled K=16 T=64 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155315
+[tiled K=16 T=64 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155176
+[tiled K=16 T=64 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 64 16 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.155321
+[tiled K=16 T=64 TW=256] MEDIAN time=0.155315 min=0.155145 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=128 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.138444
+[tiled K=2 T=128 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.138073
+[tiled K=2 T=128 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.138084
+[tiled K=2 T=128 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.138099
+[tiled K=2 T=128 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.138637
+[tiled K=2 T=128 TW=64] MEDIAN time=0.138099 min=0.138073 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=128 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.109603
+[tiled K=2 T=128 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.109772
+[tiled K=2 T=128 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.109462
+[tiled K=2 T=128 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.109726
+[tiled K=2 T=128 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.109220
+[tiled K=2 T=128 TW=128] MEDIAN time=0.109603 min=0.109220 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=2 T=128 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.096460
+[tiled K=2 T=128 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.095971
+[tiled K=2 T=128 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.096489
+[tiled K=2 T=128 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.096168
+[tiled K=2 T=128 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 2 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.095953
+[tiled K=2 T=128 TW=256] MEDIAN time=0.096168 min=0.095953 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=128 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.141443
+[tiled K=4 T=128 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.141179
+[tiled K=4 T=128 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.141406
+[tiled K=4 T=128 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.141220
+[tiled K=4 T=128 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.141351
+[tiled K=4 T=128 TW=64] MEDIAN time=0.141351 min=0.141179 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=128 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104163
+[tiled K=4 T=128 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104156
+[tiled K=4 T=128 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104162
+[tiled K=4 T=128 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104157
+[tiled K=4 T=128 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104171
+[tiled K=4 T=128 TW=128] MEDIAN time=0.104162 min=0.104156 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=4 T=128 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.089409
+[tiled K=4 T=128 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.089406
+[tiled K=4 T=128 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.089909
+[tiled K=4 T=128 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.089405
+[tiled K=4 T=128 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 4 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.089405
+[tiled K=4 T=128 TW=256] MEDIAN time=0.089406 min=0.089405 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=128 TW=64] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.189497
+[tiled K=8 T=128 TW=64] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.189840
+[tiled K=8 T=128 TW=64] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.189836
+[tiled K=8 T=128 TW=64] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.189469
+[tiled K=8 T=128 TW=64] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 64 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.189870
+[tiled K=8 T=128 TW=64] MEDIAN time=0.189836 min=0.189469 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=128 TW=128] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.129506
+[tiled K=8 T=128 TW=128] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.130184
+[tiled K=8 T=128 TW=128] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.129892
+[tiled K=8 T=128 TW=128] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.129994
+[tiled K=8 T=128 TW=128] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 128 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.129549
+[tiled K=8 T=128 TW=128] MEDIAN time=0.129892 min=0.129506 result=('39', '29392', '96805', '1690289137') consistent=True
+[tiled K=8 T=128 TW=256] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104639
+[tiled K=8 T=128 TW=256] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104172
+[tiled K=8 T=128 TW=256] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104605
+[tiled K=8 T=128 TW=256] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104527
+[tiled K=8 T=128 TW=256] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_sw.exe 100000 100000 0 tiled 128 8 256 env={} -> best=39 i=29392 j=96805 checksum=1690289137 time=0.104190
+[tiled K=8 T=128 TW=256] MEDIAN time=0.104527 min=0.104172 result=('39', '29392', '96805', '1690289137') consistent=True

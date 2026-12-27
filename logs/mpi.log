@@ -1,0 +1,199 @@
+[seq] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 40000 40000 0 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.799000
+[seq] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 40000 40000 0 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.828000
+[seq] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 40000 40000 0 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.796000
+[seq] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 40000 40000 0 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.810000
+[seq] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\seq.exe 40000 40000 0 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.798000
+[seq] MEDIAN time=1.799000 min=1.796000 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=16] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.452911
+[Bsweep P=4 B=16] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.437956
+[Bsweep P=4 B=16] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.437732
+[Bsweep P=4 B=16] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.434768
+[Bsweep P=4 B=16] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.445307
+[Bsweep P=4 B=16] MEDIAN time=0.437956 min=0.434768 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=32] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.435766
+[Bsweep P=4 B=32] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.440772
+[Bsweep P=4 B=32] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.460968
+[Bsweep P=4 B=32] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.432402
+[Bsweep P=4 B=32] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.436191
+[Bsweep P=4 B=32] MEDIAN time=0.436191 min=0.432402 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=64] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.433642
+[Bsweep P=4 B=64] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.436969
+[Bsweep P=4 B=64] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.428561
+[Bsweep P=4 B=64] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.432543
+[Bsweep P=4 B=64] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.468032
+[Bsweep P=4 B=64] MEDIAN time=0.433642 min=0.428561 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=128] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.462029
+[Bsweep P=4 B=128] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.421702
+[Bsweep P=4 B=128] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.428054
+[Bsweep P=4 B=128] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.437004
+[Bsweep P=4 B=128] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.436033
+[Bsweep P=4 B=128] MEDIAN time=0.436033 min=0.421702 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=256] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.431898
+[Bsweep P=4 B=256] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.437152
+[Bsweep P=4 B=256] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.433554
+[Bsweep P=4 B=256] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.435539
+[Bsweep P=4 B=256] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.426934
+[Bsweep P=4 B=256] MEDIAN time=0.433554 min=0.426934 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=512] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.448881
+[Bsweep P=4 B=512] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.431270
+[Bsweep P=4 B=512] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.491832
+[Bsweep P=4 B=512] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.474977
+[Bsweep P=4 B=512] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.447892
+[Bsweep P=4 B=512] MEDIAN time=0.448881 min=0.431270 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=1024] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.494551
+[Bsweep P=4 B=1024] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.454581
+[Bsweep P=4 B=1024] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.501288
+[Bsweep P=4 B=1024] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.461749
+[Bsweep P=4 B=1024] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.499088
+[Bsweep P=4 B=1024] MEDIAN time=0.494551 min=0.454581 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=2048] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.486752
+[Bsweep P=4 B=2048] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.512994
+[Bsweep P=4 B=2048] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.486101
+[Bsweep P=4 B=2048] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.484770
+[Bsweep P=4 B=2048] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.485142
+[Bsweep P=4 B=2048] MEDIAN time=0.486101 min=0.484770 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=4 B=4096] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.541138
+[Bsweep P=4 B=4096] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.541954
+[Bsweep P=4 B=4096] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.540751
+[Bsweep P=4 B=4096] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.537419
+[Bsweep P=4 B=4096] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.630836
+[Bsweep P=4 B=4096] MEDIAN time=0.541138 min=0.537419 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=16] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.371428
+[Bsweep P=6 B=16] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.310683
+[Bsweep P=6 B=16] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.298444
+[Bsweep P=6 B=16] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.295643
+[Bsweep P=6 B=16] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 16 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.308407
+[Bsweep P=6 B=16] MEDIAN time=0.308407 min=0.295643 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=32] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.305503
+[Bsweep P=6 B=32] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.309391
+[Bsweep P=6 B=32] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.307557
+[Bsweep P=6 B=32] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.290417
+[Bsweep P=6 B=32] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 32 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.299058
+[Bsweep P=6 B=32] MEDIAN time=0.305503 min=0.290417 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=64] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.300600
+[Bsweep P=6 B=64] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.299860
+[Bsweep P=6 B=64] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.297456
+[Bsweep P=6 B=64] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.294772
+[Bsweep P=6 B=64] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.346127
+[Bsweep P=6 B=64] MEDIAN time=0.299860 min=0.294772 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=128] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.327289
+[Bsweep P=6 B=128] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.313298
+[Bsweep P=6 B=128] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.303832
+[Bsweep P=6 B=128] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.297769
+[Bsweep P=6 B=128] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 128 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.298151
+[Bsweep P=6 B=128] MEDIAN time=0.303832 min=0.297769 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=256] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.303613
+[Bsweep P=6 B=256] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.298688
+[Bsweep P=6 B=256] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.298367
+[Bsweep P=6 B=256] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.305810
+[Bsweep P=6 B=256] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 256 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.351154
+[Bsweep P=6 B=256] MEDIAN time=0.303613 min=0.298367 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=512] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.386843
+[Bsweep P=6 B=512] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.312134
+[Bsweep P=6 B=512] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.304272
+[Bsweep P=6 B=512] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.318277
+[Bsweep P=6 B=512] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 512 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.314361
+[Bsweep P=6 B=512] MEDIAN time=0.314361 min=0.304272 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=1024] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.335154
+[Bsweep P=6 B=1024] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.340673
+[Bsweep P=6 B=1024] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.346385
+[Bsweep P=6 B=1024] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.335117
+[Bsweep P=6 B=1024] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 1024 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.318014
+[Bsweep P=6 B=1024] MEDIAN time=0.335154 min=0.318014 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=2048] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.362427
+[Bsweep P=6 B=2048] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.375793
+[Bsweep P=6 B=2048] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.409629
+[Bsweep P=6 B=2048] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.360074
+[Bsweep P=6 B=2048] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 2048 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.366895
+[Bsweep P=6 B=2048] MEDIAN time=0.366895 min=0.360074 result=('33', '28392', '17546', '1643485458') consistent=True
+[Bsweep P=6 B=4096] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.422097
+[Bsweep P=6 B=4096] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.451051
+[Bsweep P=6 B=4096] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.412445
+[Bsweep P=6 B=4096] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.415366
+[Bsweep P=6 B=4096] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 4096 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.419901
+[Bsweep P=6 B=4096] MEDIAN time=0.419901 min=0.412445 result=('33', '28392', '17546', '1643485458') consistent=True
+best measured B: {4: 256, 6: 64}
+[strong P=1] run0: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.757194
+[strong P=1] run1: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.743561
+[strong P=1] run2: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.758772
+[strong P=1] run3: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.698059
+[strong P=1] run4: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=1.670180
+[strong P=1] MEDIAN time=1.743561 min=1.670180 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=2] run0: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.878933
+[strong P=2] run1: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.910145
+[strong P=2] run2: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.871235
+[strong P=2] run3: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.916244
+[strong P=2] run4: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.887647
+[strong P=2] MEDIAN time=0.887647 min=0.871235 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=4] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.440199
+[strong P=4] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.457121
+[strong P=4] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.432927
+[strong P=4] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.454569
+[strong P=4] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.434868
+[strong P=4] MEDIAN time=0.440199 min=0.432927 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=6] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.305619
+[strong P=6] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.310714
+[strong P=6] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.311327
+[strong P=6] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.318230
+[strong P=6] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.326181
+[strong P=6] MEDIAN time=0.311327 min=0.305619 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=8] run0: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.319865
+[strong P=8] run1: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.303353
+[strong P=8] run2: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.302216
+[strong P=8] run3: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.310940
+[strong P=8] run4: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.337317
+[strong P=8] MEDIAN time=0.310940 min=0.302216 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=12] run0: cpus=12(mask 3F555) cmd=mpiexec -n 12 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.261346
+[strong P=12] run1: cpus=12(mask 3F555) cmd=mpiexec -n 12 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.276340
+[strong P=12] run2: cpus=12(mask 3F555) cmd=mpiexec -n 12 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.270736
+[strong P=12] run3: cpus=12(mask 3F555) cmd=mpiexec -n 12 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.285209
+[strong P=12] run4: cpus=12(mask 3F555) cmd=mpiexec -n 12 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.272574
+[strong P=12] MEDIAN time=0.272574 min=0.261346 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=14] run0: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.250917
+[strong P=14] run1: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.269992
+[strong P=14] run2: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.257463
+[strong P=14] run3: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.281951
+[strong P=14] run4: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.266308
+[strong P=14] MEDIAN time=0.266308 min=0.250917 result=('33', '28392', '17546', '1643485458') consistent=True
+[strong P=20] run0: cpus=20(mask FFFFF) cmd=mpiexec -n 20 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.245078
+[strong P=20] run1: cpus=20(mask FFFFF) cmd=mpiexec -n 20 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.254355
+[strong P=20] run2: cpus=20(mask FFFFF) cmd=mpiexec -n 20 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.239170
+[strong P=20] run3: cpus=20(mask FFFFF) cmd=mpiexec -n 20 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.260677
+[strong P=20] run4: cpus=20(mask FFFFF) cmd=mpiexec -n 20 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 40000 40000 0 64 env={} -> best=33 i=28392 j=17546 checksum=1643485458 time=0.250489
+[strong P=20] MEDIAN time=0.250489 min=0.239170 result=('33', '28392', '17546', '1643485458') consistent=True
+[weak P=1] run0: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.438572
+[weak P=1] run1: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.443059
+[weak P=1] run2: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.445808
+[weak P=1] run3: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.438277
+[weak P=1] run4: cpus=1(mask 1) cmd=mpiexec -n 1 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 20000 0 64 env={} -> best=32 i=4969 j=18131 checksum=411094352 time=0.432572
+[weak P=1] MEDIAN time=0.438572 min=0.432572 result=('32', '4969', '18131', '411094352') consistent=True
+[weak P=2] run0: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 40000 0 64 env={} -> best=32 i=4969 j=18131 checksum=821641329 time=0.442381
+[weak P=2] run1: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 40000 0 64 env={} -> best=32 i=4969 j=18131 checksum=821641329 time=0.431655
+[weak P=2] run2: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 40000 0 64 env={} -> best=32 i=4969 j=18131 checksum=821641329 time=0.441403
+[weak P=2] run3: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 40000 0 64 env={} -> best=32 i=4969 j=18131 checksum=821641329 time=0.463831
+[weak P=2] run4: cpus=2(mask 5) cmd=mpiexec -n 2 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 40000 0 64 env={} -> best=32 i=4969 j=18131 checksum=821641329 time=0.465422
+[weak P=2] MEDIAN time=0.442381 min=0.431655 result=('32', '4969', '18131', '821641329') consistent=True
+[weak P=4] run0: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 80000 0 64 env={} -> best=32 i=1490 j=78372 checksum=1643945264 time=0.484472
+[weak P=4] run1: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 80000 0 64 env={} -> best=32 i=1490 j=78372 checksum=1643945264 time=0.492021
+[weak P=4] run2: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 80000 0 64 env={} -> best=32 i=1490 j=78372 checksum=1643945264 time=0.465422
+[weak P=4] run3: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 80000 0 64 env={} -> best=32 i=1490 j=78372 checksum=1643945264 time=0.476130
+[weak P=4] run4: cpus=4(mask 55) cmd=mpiexec -n 4 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 80000 0 64 env={} -> best=32 i=1490 j=78372 checksum=1643945264 time=0.464901
+[weak P=4] MEDIAN time=0.476130 min=0.464901 result=('32', '1490', '78372', '1643945264') consistent=True
+[weak P=6] run0: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 120000 0 64 env={} -> best=34 i=5514 j=104199 checksum=2465827849 time=0.509188
+[weak P=6] run1: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 120000 0 64 env={} -> best=34 i=5514 j=104199 checksum=2465827849 time=0.525064
+[weak P=6] run2: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 120000 0 64 env={} -> best=34 i=5514 j=104199 checksum=2465827849 time=0.512324
+[weak P=6] run3: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 120000 0 64 env={} -> best=34 i=5514 j=104199 checksum=2465827849 time=0.514233
+[weak P=6] run4: cpus=6(mask 555) cmd=mpiexec -n 6 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 120000 0 64 env={} -> best=34 i=5514 j=104199 checksum=2465827849 time=0.485811
+[weak P=6] MEDIAN time=0.512324 min=0.485811 result=('34', '5514', '104199', '2465827849') consistent=True
+[weak P=8] run0: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 160000 0 64 env={} -> best=34 i=5514 j=104199 checksum=3286929093 time=0.635523
+[weak P=8] run1: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 160000 0 64 env={} -> best=34 i=5514 j=104199 checksum=3286929093 time=0.646783
+[weak P=8] run2: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 160000 0 64 env={} -> best=34 i=5514 j=104199 checksum=3286929093 time=0.648834
+[weak P=8] run3: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 160000 0 64 env={} -> best=34 i=5514 j=104199 checksum=3286929093 time=0.650309
+[weak P=8] run4: cpus=8(mask 3555) cmd=mpiexec -n 8 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 160000 0 64 env={} -> best=34 i=5514 j=104199 checksum=3286929093 time=0.655757
+[weak P=8] MEDIAN time=0.648834 min=0.635523 result=('34', '5514', '104199', '3286929093') consistent=True
+[weak P=14] run0: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 280000 0 64 env={} -> best=35 i=12591 j=172234 checksum=1455426299 time=0.845378
+[weak P=14] run1: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 280000 0 64 env={} -> best=35 i=12591 j=172234 checksum=1455426299 time=0.854237
+[weak P=14] run2: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 280000 0 64 env={} -> best=35 i=12591 j=172234 checksum=1455426299 time=0.881191
+[weak P=14] run3: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 280000 0 64 env={} -> best=35 i=12591 j=172234 checksum=1455426299 time=0.800050
+[weak P=14] run4: cpus=14(mask FF555) cmd=mpiexec -n 14 C:\Users\Mehmet Ali\CE403_Project\mpi_wave.exe 20000 280000 0 64 env={} -> best=35 i=12591 j=172234 checksum=1455426299 time=0.841149
+[weak P=14] MEDIAN time=0.845378 min=0.800050 result=('35', '12591', '172234', '1455426299') consistent=True

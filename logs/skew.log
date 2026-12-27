@@ -1,0 +1,52 @@
+[omp_skew 10x10] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 10 10 0 env={} -> best=4 i=3 j=5 checksum=53 time=0.001000
+[omp_skew 10x10] MEDIAN time=0.001000 min=0.001000 result=('4', '3', '5', '53') consistent=True
+[cuda_skew_naive 10x10] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 10 10 0 naive env={} -> best=4 i=3 j=5 checksum=53 time=0.000221
+[cuda_skew_naive 10x10] MEDIAN time=0.000221 min=0.000221 result=('4', '3', '5', '53') consistent=True
+[omp_skew 1000x1000] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 1000 1000 0 env={} -> best=22 i=356 j=812 checksum=1228663 time=0.081000
+[omp_skew 1000x1000] MEDIAN time=0.081000 min=0.081000 result=('22', '356', '812', '1228663') consistent=True
+[cuda_skew_naive 1000x1000] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 1000 1000 0 naive env={} -> best=22 i=356 j=812 checksum=1228663 time=0.021814
+[cuda_skew_naive 1000x1000] MEDIAN time=0.021814 min=0.021814 result=('22', '356', '812', '1228663') consistent=True
+[omp_skew 2000x3000] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 2000 3000 0 env={} -> best=28 i=104 j=2413 checksum=7390761 time=0.177000
+[omp_skew 2000x3000] MEDIAN time=0.177000 min=0.177000 result=('28', '104', '2413', '7390761') consistent=True
+[cuda_skew_naive 2000x3000] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 2000 3000 0 naive env={} -> best=28 i=104 j=2413 checksum=7390761 time=0.048134
+[cuda_skew_naive 2000x3000] MEDIAN time=0.048134 min=0.048134 result=('28', '104', '2413', '7390761') consistent=True
+[omp_skew 20000x20000] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 20000 20000 0 env={} -> best=34 i=10207 j=3470 checksum=489273430 time=1.512000
+[omp_skew 20000x20000] MEDIAN time=1.512000 min=1.512000 result=('34', '10207', '3470', '489273430') consistent=True
+[cuda_skew_naive 20000x20000] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 20000 20000 0 naive env={} -> best=34 i=10207 j=3470 checksum=489273430 time=0.451570
+[cuda_skew_naive 20000x20000] MEDIAN time=0.451570 min=0.451570 result=('34', '10207', '3470', '489273430') consistent=True
+[omp_skew thr=1] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=36 i=27647 j=2059 checksum=1100834209 time=0.239000
+[omp_skew thr=1] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=36 i=27647 j=2059 checksum=1100834209 time=0.238000
+[omp_skew thr=1] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=36 i=27647 j=2059 checksum=1100834209 time=0.257000
+[omp_skew thr=1] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=36 i=27647 j=2059 checksum=1100834209 time=0.235000
+[omp_skew thr=1] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '1'} -> best=36 i=27647 j=2059 checksum=1100834209 time=0.241000
+[omp_skew thr=1] MEDIAN time=0.239000 min=0.235000 result=('36', '27647', '2059', '1100834209') consistent=True
+[omp_skew thr=4] run0: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.784000
+[omp_skew thr=4] run1: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.879000
+[omp_skew thr=4] run2: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.880000
+[omp_skew thr=4] run3: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.917000
+[omp_skew thr=4] run4: cpus=4(mask 55) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '4'} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.838000
+[omp_skew thr=4] MEDIAN time=1.879000 min=1.784000 result=('36', '27647', '2059', '1100834209') consistent=True
+[omp_skew thr=6] run0: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=36 i=27647 j=2059 checksum=1100834209 time=2.718000
+[omp_skew thr=6] run1: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=36 i=27647 j=2059 checksum=1100834209 time=2.675000
+[omp_skew thr=6] run2: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=36 i=27647 j=2059 checksum=1100834209 time=2.718000
+[omp_skew thr=6] run3: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=36 i=27647 j=2059 checksum=1100834209 time=2.663000
+[omp_skew thr=6] run4: cpus=6(mask 555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '6'} -> best=36 i=27647 j=2059 checksum=1100834209 time=2.627000
+[omp_skew thr=6] MEDIAN time=2.675000 min=2.627000 result=('36', '27647', '2059', '1100834209') consistent=True
+[omp_skew thr=12] run0: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=36 i=27647 j=2059 checksum=1100834209 time=5.167000
+[omp_skew thr=12] run1: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=36 i=27647 j=2059 checksum=1100834209 time=5.245000
+[omp_skew thr=12] run2: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=36 i=27647 j=2059 checksum=1100834209 time=5.177000
+[omp_skew thr=12] run3: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=36 i=27647 j=2059 checksum=1100834209 time=4.803000
+[omp_skew thr=12] run4: cpus=12(mask 3F555) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '12'} -> best=36 i=27647 j=2059 checksum=1100834209 time=4.835000
+[omp_skew thr=12] MEDIAN time=5.167000 min=4.803000 result=('36', '27647', '2059', '1100834209') consistent=True
+[omp_skew thr=20] run0: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=36 i=27647 j=2059 checksum=1100834209 time=8.217000
+[omp_skew thr=20] run1: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=36 i=27647 j=2059 checksum=1100834209 time=7.983000
+[omp_skew thr=20] run2: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=36 i=27647 j=2059 checksum=1100834209 time=8.195000
+[omp_skew thr=20] run3: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=36 i=27647 j=2059 checksum=1100834209 time=8.182000
+[omp_skew thr=20] run4: cpus=20(mask FFFFF) cmd=C:\Users\Mehmet Ali\CE403_Project\omp_skew.exe 30000 30000 0 env={'OMP_NUM_THREADS': '20'} -> best=36 i=27647 j=2059 checksum=1100834209 time=8.252000
+[omp_skew thr=20] MEDIAN time=8.195000 min=7.983000 result=('36', '27647', '2059', '1100834209') consistent=True
+[cuda_skew naive big] run0: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 30000 30000 0 naive env={} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.330204
+[cuda_skew naive big] run1: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 30000 30000 0 naive env={} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.347990
+[cuda_skew naive big] run2: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 30000 30000 0 naive env={} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.322928
+[cuda_skew naive big] run3: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 30000 30000 0 naive env={} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.329289
+[cuda_skew naive big] run4: cpus=1(mask 1) cmd=C:\Users\Mehmet Ali\CE403_Project\cuda_skew.exe 30000 30000 0 naive env={} -> best=36 i=27647 j=2059 checksum=1100834209 time=1.241838
+[cuda_skew naive big] MEDIAN time=1.329289 min=1.241838 result=('36', '27647', '2059', '1100834209') consistent=True
