@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CE-403 Term Project – Wavefronts at Scale</title><style>
+@page{size:A4;margin:17mm 18mm}body{font-family:Calibri,Arial,sans-serif;font-size:10.5pt;line-height:1.38;color:#111;margin:0}
+h1{font-size:19pt;line-height:1.15;margin:0 0 5px}h2{font-size:14pt;margin:20px 0 6px;border-bottom:1.5px solid #234;color:#234;break-after:avoid}h3{font-size:11.5pt;margin:13px 0 3px;color:#234;break-after:avoid}
+p{margin:4px 0 7px}ul,ol{margin:3px 0 8px;padding-left:20px}li{margin:2px 0}code{font-family:Consolas,monospace;font-size:9.2pt}
+table{border-collapse:collapse;max-width:99%;font-size:9.6pt;font-variant-numeric:tabular-nums}td,th{border:1px solid #aab;padding:2px 9px;text-align:right}td:first-child,th:first-child{text-align:left}th{background:#e6ebf1}
+.l td,.l th{text-align:left}.t{margin:8px 0 11px;break-inside:avoid}.fig{text-align:center;margin:8px 0 11px;break-inside:avoid}.cap{font-size:9.3pt;color:#333;margin:2px 0 3px}.eq{text-align:center;font-weight:bold;margin:7px 0}.pb{break-before:page}
+</style></head><body>
+<h1>Wavefronts at Scale: Parallel Local Sequence Alignment with OpenMP, MPI and CUDA</h1>
+<p><b>Mehmet Ali Yetimoglu</b> · Student ID 1006364<br>CE-403 Advances in Parallel Programming (ACP) · Term project report · Fall 2026</p>
+
+<h2>1. Overview</h2>
+<p>This project computes the same Smith-Waterman table with sequential, OpenMP, MPI and CUDA programs. It covers Parts A, B and C and two extensions: D3 (skewed dependency) and D2 (MPI + OpenMP).</p>
+<p><b>Personal ID.</b> All results use k = 0, the public test ID (seed 17, match 2, mismatch −3, gap −4), because I had not received a personal ID when this report was written. Every program takes k as an argument, and <code>PROJECT_ID=&lt;k&gt; ./run_all.sh</code> repeats all experiments for another ID.</p>
+{{sum}}
+<ul><li>The fastest version is the optimized CUDA kernel. At N = M = 100 000 it reaches 111.8 GCUPS.</li>
+<li>On the CPU, the MPI pipeline and tiled OpenMP are the fastest, at 6.7 and 6.3 GCUPS.</li>
+<li>The OpenMP anti-diagonal version does not scale on this machine. Section 3 explains why.</li></ul>
+
+<h2>2. Setup and correctness</h2>
+<h3>2.1 Hardware and software</h3>
+<div class="t l"><table><tr><th>Item</th><th>Used here</th></tr><tr><td>CPU</td><td>Intel Core i7-13650HX: 6 P-cores with two hardware threads each and 8 E-cores (20 logical CPUs)</td></tr><tr><td>Memory</td><td>16 GB</td></tr><tr><td>GPU</td><td>NVIDIA GeForce RTX 4070 Laptop, 36 SMs, 8 GB</td></tr><tr><td>Compilers</td><td>gcc 16.2 <code>-O3 -march=native -fopenmp</code>; nvcc 13.5 <code>-O3 -arch=sm_89</code></td></tr><tr><td>MPI and system</td><td>MS-MPI 10.1, Windows 11, one machine</td></tr></table></div>
+<h3>2.2 Measurement method</h3>
+<ul><li>Each time is the median of 5 runs and excludes sequence generation.</li>
+<li>Raw output is in <code>logs/</code> and the medians are in <code>results/</code>. Both are written by <code>scripts/bench.py</code>.</li>
+<li>Every run is pinned to fixed CPUs, because P-cores and E-cores have different speeds. Workers 1–6 use the P-cores, 7–14 the E-cores, and 15–20 the second hardware threads of the P-cores.</li></ul>
+<h3>2.3 Correctness</h3>
+<p>Twelve program configurations were compared with the sequential program on 13 sizes. All <b>156 of 156</b> comparisons agree in best, i, j and checksum (<code>results/check.csv</code>). The sizes include N ≠ M, single rows and columns, sizes that the tile and rank counts do not divide, and more ranks than columns.</p>
+<p>A second test uses 60 random cases with N, M ≤ 150, random IDs, tile sizes, and thread and rank counts. It compares all programs, including D3 and D2, with a separate full-table program written in Python. All <b>540 of 540</b> comparisons agree (<code>logs/fuzz.log</code>). In 29 of the cases several cells share the best score, so the tie-break is tested too.</p>
+<p>The public results are reproduced:</p>
+<div class="t"><table><tr><th>N × M</th><th>best</th><th>(i, j)</th><th>checksum</th><th>D3 best</th><th>D3 (i, j)</th><th>D3 checksum</th></tr><tr><td>10 × 10</td><td>4</td><td>(3, 5)</td><td>53</td><td>4</td><td>(3, 5)</td><td>53</td></tr><tr><td>1 000 × 1 000</td><td>22</td><td>(356, 813)</td><td>1026557</td><td>22</td><td>(356, 812)</td><td>1228663</td></tr><tr><td>2 000 × 3 000</td><td>24</td><td>(1994, 2135)</td><td>6187447</td><td>28</td><td>(104, 2413)</td><td>7390761</td></tr><tr><td>20 000 × 20 000</td><td>32</td><td>(4969, 18131)</td><td>411094352</td><td>34</td><td>(10207, 3470)</td><td>489273430</td></tr></table></div>
+<h3>2.4 Finding the best cell in parallel</h3>
+<p>Each worker stores its best cell as one 64-bit key:</p>
+<p class="eq">key = score · 2<sup>40</sup> + (2<sup>40</sup> − 1 − pos),&nbsp;&nbsp; pos = (i − 1) · M + (j − 1)</p>
+<p>A higher score gives a larger key. For equal scores, the cell that comes first in row-major order gives the larger key. The global result is therefore a plain maximum: <code>MPI_MAX</code> in MPI, <code>atomicMax</code> in CUDA and a merge at the end in OpenMP. <code>MPI_MAXLOC</code> on (score, rank) would choose the lowest rank instead of the smallest (i, j), which is wrong. The checksum is a <code>uint32_t</code> sum, which wraps modulo 2<sup>32</sup> as required.</p>
+<h3>2.5 Memory</h3>
+<p>No version stores the table; all use O(N + M) memory. The full table would need 10 GB at N = M = 50 000. The peak values in Table 1 were sampled with psutil, because <code>/usr/bin/time -v</code> is not available on Windows. The higher MPI and CUDA values are mostly runtime overhead, not table data.</p>
+
+<h2>3. Part A: sequential and OpenMP</h2>
+<h3>3.1 Design</h3>
+<ul><li><b>Sequential.</b> Row by row with two row buffers. This is the baseline for all speedups.</li>
+<li><b>Anti-diagonal.</b> On diagonal d = i + j, row i runs from max(1, d − M) to min(N, d − 1). Three diagonals are kept. Each thread takes one contiguous part of the diagonal, and there is one barrier per diagonal. B is stored reversed so that the loop can use SIMD.</li>
+<li><b>Tiled.</b> The table is cut into tiles of S × S cells. Tiles on one tile-diagonal run in parallel with dynamic scheduling. One array holds the bottom borders and one the right borders.</li>
+<li><b>Tile corner.</b> A tile also needs H[i0−1][j0−1], which its neighbours would overwrite. Each tile therefore saves the corner for its right neighbour before it writes its own border.</li></ul>
+<h3>3.2 Results</h3>
+{{omps}}{{omp}}{{f1}}
+<h3>3.3 Why the tiled version is faster</h3>
+<ul><li><b>Synchronization.</b> The anti-diagonal version needs 59 999 barriers; the tiled version needs 235. One thread computes an average diagonal in about 3 µs (0.185 s / 59 999). With 6 threads each diagonal takes about 28 µs, so nearly all the time is synchronization, and more threads make it slower.</li>
+<li><b>Cache.</b> A tile works on one row of 256 integers and its borders, which fit in the L1 cache. The diagonal version passes over arrays of up to N integers on every diagonal.</li>
+<li><b>Load balance.</b> There are 118 × 118 tiles. The first and last 19 tile-diagonals have fewer than 20 tiles, so some of 20 threads must wait there.</li></ul>
+<p>With one thread, the anti-diagonal version is 5.5 times faster than the baseline because its cells are independent and can use SIMD. The row-by-row loop cannot, since each cell needs its left neighbour. The tiled speedup grows slowly beyond 6 threads, where the slower E-cores and shared P-cores are added.</p>
+
+<h2>4. Part B: MPI</h2>
+<h3>4.1 Ping-pong</h3>
+<p>Two ranks on different P-cores exchange messages of 1 B to 16 MB. The model T(n) = α + β·n is fitted by least squares on the relative error.</p>
+{{pp}}{{f2}}
+<p>The time jumps from 0.63 µs at 2 KB to 2.4 µs at 4 KB, probably because the library changes its protocol. One line cannot describe this jump. Both ranks run on one machine, so these values describe shared memory and not a network.</p>
+<h3>4.2 Pipelined wavefront</h3>
+<ul><li>Rank r owns about M/P consecutive columns and generates only its part of B.</li>
+<li>For each block of B rows, a rank receives the left border, computes its cells and sends its last column to rank r + 1.</li>
+<li>The corner value is the last element of the previous message, so it does not have to be sent again.</li>
+<li>The checksum uses <code>MPI_Reduce</code> with <code>MPI_SUM</code>, and the best cell uses <code>MPI_MAX</code> on the key from Section 2.4.</li></ul>
+<h3>4.3 Performance model</h3>
+<p>One stage computes B · M/P cells and sends B integers (4B bytes). The last rank finishes after N/B + P − 1 stages:</p>
+<p class="eq">T(B) = (N/B + P − 1) · (B · (M/P) · t<sub>c</sub> + α + 4βB)</p>
+<p>Only two parts depend on B: the latency Nα/B, which falls with B, and the pipeline start-up (P − 1) · B · (M t<sub>c</sub>/P + 4β), which grows with B. Setting the derivative to zero gives:</p>
+<p class="eq">B* = √( N α / ((P − 1) · (M t<sub>c</sub>/P + 4β)) )</p>
+<p>With t<sub>c</sub> = 1.124 ns from the sequential run, the prediction is <b>B* = {{b4}} for P = 4 and {{b6}} for P = 6</b>.</p>
+{{bsweep}}{{f3}}
+<ul><li><b>Small B.</b> From B = 16 to 256 the measured time is almost constant, because α is very small. The fastest values are B = 256 (P = 4) and B = 64 (P = 6), but the differences are too small to confirm the exact position of B*.</li>
+<li><b>Large B.</b> The time rises as predicted, because the last ranks wait longer for the pipeline to fill.</li>
+<li><b>Error.</b> The model is between 2 % too low and 11 % too high. A likely reason is that t<sub>c</sub> was measured with full rows of 160 KB, while each rank works on shorter rows that fit the cache better.</li></ul>
+<h3>4.4 Scaling</h3>
+{{scal}}{{f4}}
+<p>Strong scaling is close to ideal up to 6 ranks, which all run on P-cores. From 8 ranks on, some ranks run on E-cores but still get the same number of columns, so the fast ranks wait for the slow ones. Giving the E-cores fewer columns should help; this was not implemented. Weak scaling shows the same effect.</p>
+
+<h2>5. Part C: CUDA</h2>
+<h3>5.1 Design</h3>
+<ul><li><b>Naive kernel.</b> One launch per anti-diagonal and one thread per cell, with three diagonals in global memory. N = M = 100 000 needs 199 999 launches.</li>
+<li><b>Tiled kernel.</b> One block per tile and one launch per tile-diagonal. Thread t computes column s − t in step s. The value from the thread above passes through shared memory, with one <code>__syncthreads()</code> per step. Only tile borders are in global memory.</li>
+<li><b>Optimized kernel.</b> Each thread computes K rows per step and keeps their values in registers. One synchronization then covers K cells per thread instead of one.</li>
+<li><b>Results on the GPU.</b> Each block reduces its checksum and best key, then uses one <code>atomicAdd</code> and one <code>atomicMax</code>. Only 12 bytes are copied to the host.</li></ul>
+<h3>5.2 Results</h3>
+{{f5}}{{k1}}{{kk}}{{size}}
+<ul><li><b>Naive.</b> It takes 2.81 s, or 3.6 GCUPS, which is 14.0 µs per launch. An empty kernel launch costs about the same (14.4 µs), so this version is limited by launch overhead.</li>
+<li><b>Tile size.</b> Wider tiles are usually better because each tile has a start and end phase in which some threads are idle. The best plain tile is 128 × 256.</li>
+<li><b>Rows per thread.</b> K = 4 is 14 % faster than K = 1. Larger K makes the tiles so tall that too few can run at the same time.</li></ul>
+<h3>5.3 What limits the fastest kernel</h3>
+<p>Nsight Compute profiled one launch of the optimized kernel (T = 128, K = 4, TW = 256) in the middle of the wavefront, at N = M = 100 000 (<code>logs/ncu_optimized.txt</code>).</p>
+<div class="t l"><table><tr><th>Possible limit</th><th>Evidence</th><th>Conclusion</th></tr><tr><td>Memory bandwidth</td><td>DRAM throughput is 1.4 % of the maximum</td><td>Not the limit</td></tr><tr><td>Launch overhead</td><td>586 empty launches take 8.4 ms of the 89 ms run</td><td>About 9 %, not the main limit</td></tr><tr><td>Occupancy</td><td>40.8 % achieved, 83.3 % possible</td><td>Main limit: too few tiles</td></tr><tr><td>Latency</td><td>Issue slots are busy 58.8 % of the time</td><td>Threads often wait, with one barrier in every step</td></tr></table></div>
+<p>The GPU can hold 360 of these blocks at once, but a tile-diagonal has only 131 tiles on average (<code>logs/cudaan.log</code>). This also explains Table 9: larger problems have longer tile-diagonals and reach a higher rate, up to 137 GCUPS.</p>
+
+<h2>6. Part D: extensions</h2>
+<h3>6.1 D3: skewed dependency</h3>
+<p><b>Why the old schedule fails.</b> The new neighbour (i−1, j+1) has the same i + j as (i, j). Cells on one anti-diagonal now depend on each other and cannot be computed in parallel.</p>
+<p><b>New schedule.</b> With t = 2i + j, every dependency lies on an earlier wavefront:</p>
+<div class="t"><table><tr><th>Neighbour</th><th>(i−1, j−1)</th><th>(i−1, j)</th><th>(i, j−1)</th><th>(i−1, j+1)</th></tr><tr><td>Wavefront</td><td>t − 3</td><td>t − 2</td><td>t − 1</td><td>t − 1</td></tr></table></div>
+<ul><li>Four wavefront buffers are needed instead of three.</li><li>There are 2N + M − 2 wavefronts instead of N + M − 1, and each has at most min(N, M/2) cells.</li>
+<li>Rectangular tiles no longer work. A tile would need its right neighbour, which already needs that tile. Slanted tiles would solve this; they were not implemented.</li></ul>
+{{skew}}
+<p>The OpenMP version again gets slower with more threads, because it needs a barrier for each of about 90 000 wavefronts. Both versions give the public results in Section 2.3.</p>
+<h3>6.2 D2: MPI + OpenMP</h3>
+<p>Each rank divides its columns among its OpenMP threads, which form a second pipeline in shared memory. A thread waits on an atomic row counter until its left neighbour has finished the block. The first thread receives from the previous rank and the last thread sends to the next.</p>
+{{hyb}}
+<p>Pure MPI was faster for every core count. Both versions have the same number of pipeline stages, so threads do not shorten the pipeline. Messages inside one machine are already cheap, which leaves little to gain. A hybrid version may do better between machines, but I could not test this.</p>
+
+<h2>7. Limitations</h2>
+<ul><li>The results use the public ID, not a personal ID, and the hidden test sizes were not available.</li><li>Only one machine with one GPU was used. There are no measurements between nodes, and D1 was not possible.</li><li>CPU scaling was measured at N = M = 30 000 and 40 000, and the common comparison at 50 000. Only CUDA was measured at 100 000 and above.</li><li>Beyond 6 workers, CPU scaling mixes fast and slow cores.</li><li>The Nsight Compute values describe one launch, not the whole run.</li></ul>
+
+<h2>8. How to reproduce</h2>
+<p>The README describes how to build and run each program. <code>./run_all.sh</code> builds everything, runs all experiments and creates the logs, result files and figures. <code>python scripts/make_report.py</code> then fills the tables of this report from the result files.</p>
+
+<h2 class="pb">Appendix: AI-usage statement</h2>
+<h3>Tools</h3><p>Claude Code (Anthropic) in VS Code, with the models Claude Sonnet 5.5 and, for the final revisions of the report and scripts, Claude Opus 5.6. No other AI tool was used.</p>
+<h3>What the tool did</h3><ul><li>It wrote essentially all of the code for Parts A to D, the scripts, the README and this report.</li><li>It compiled, tested and debugged the programs and ran the measurements on my computer.</li></ul>
+<h3>What I did</h3><ul><li>I gave the tool the assignment and decided which ID to use.</li><li>I asked for the additional extension work and for the revisions of this report.</li><li>I approved the Nsight Compute run and provided the hardware for all measurements.</li><li>I did not write the source code by hand.</li></ul>
+<h3>Where the tool was wrong</h3>
+<p>The numbers in these examples come from early test runs whose logs were not kept.</p>
+<ol><li><b>Slow search for the best cell.</b> The first MPI and tiled OpenMP programs passed all tests, but MPI with one rank took 6.1 s and the sequential program 1.6 s. Part of this came from unpinned runs. With pinned runs the MPI code was still about four times slower, because of how it tracked the best cell. A simple integer comparison fixed it.</li><li><b>Unreliable timings.</b> The first measurements were not pinned to CPUs. The same program was about three times slower on an E-core than on a P-core. These results were discarded and all runs were repeated with fixed CPUs.</li></ol>
+</body></html>
